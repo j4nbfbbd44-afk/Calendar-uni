@@ -1168,5 +1168,149 @@
   "week": "2026-11-30",
   "at": "2026-11-29T10:57:45+00:00",
   "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "added",
+  "text": "Thu 09:00-10:00 Ғылыми зерттеу әдістері №201 Жактаева лек",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "added",
+  "text": "Thu 10:00-13:00 ҒЗӘ №201 Жактаева сем",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "added",
+  "text": "Thu 09:00-10:00 Ғылыми зерттеу әдістері №201 Жактаева лек",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "added",
+  "text": "Thu 10:00-13:00 ҒЗӘ №201 Жактаева сем",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "f-26-03-kaz-qazan",
+  "name": "Ф 26-03 каз қазан",
+  "kind": "added",
+  "text": "Thu 09:00-10:00 Ғылыми зерттеу әдістері №201 Жактаева лек",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "f-26-03-kaz-qazan",
+  "name": "Ф 26-03 каз қазан",
+  "kind": "added",
+  "text": "Sat 13:00-16:00 ҒЗӘ №320 Жактаева сем",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "removed",
+  "text": "Thu 12:00-15:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "added",
+  "text": "Thu 14:00-17:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Mon 11:00-15:00 M&P: Anat. Sharipova №106",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Thu 15:00-17:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Thu 12:00-14:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Fri 08:00-11:00 M&P: Anat. Sharipova №212",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Fri 11:00-12:00 M&P: Anat. Sharipova №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "changed",
+  "text": "Sat 15:00-18:00 Biology sem №314 Alibekova  ->  15:00-18:00 Biology sem №212 Alibekova",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "added",
+  "text": "Sat 15:00-18:00 Biology sem №314 Alibekova",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "changed",
+  "text": "Fri 15:00-18:00 Biology sem №314 Alibekova  ->  15:00-18:00 Biology sem №212 Alibekova",
+  "week": "2026-11-30",
+  "at": "2026-11-29T13:07:25+00:00",
+  "why": "updated"
  }
 ]

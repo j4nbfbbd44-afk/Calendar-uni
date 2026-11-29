@@ -2849,11 +2849,11 @@
     },
     {
      "day": 3,
-     "end": "15:00",
+     "end": "17:00",
      "kind": "",
      "location": "Room 316",
      "shared_with": [],
-     "start": "12:00",
+     "start": "14:00",
      "text": "D&H: Immun. Akimnyazova №316"
     },
     {
@@ -2925,15 +2925,6 @@
      "text": "D&H: Biochem Tastanbekov №203"
     },
     {
-     "day": 0,
-     "end": "15:00",
-     "kind": "",
-     "location": "Room 106",
-     "shared_with": [],
-     "start": "11:00",
-     "text": "M&P: Anat. Sharipova №106"
-    },
-    {
      "day": 1,
      "end": "15:00",
      "kind": "",
@@ -2989,12 +2980,30 @@
     },
     {
      "day": 3,
-     "end": "17:00",
+     "end": "14:00",
      "kind": "",
      "location": "Room 316",
      "shared_with": [],
-     "start": "15:00",
+     "start": "12:00",
      "text": "D&H: Immun. Akimnyazova №316"
+    },
+    {
+     "day": 4,
+     "end": "11:00",
+     "kind": "",
+     "location": "Room 212",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Sharipova №212"
+    },
+    {
+     "day": 4,
+     "end": "12:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "11:00",
+     "text": "M&P: Anat. Sharipova №209"
     },
     {
      "day": 4,
@@ -4951,6 +4960,29 @@
     },
     {
      "day": 3,
+     "end": "10:00",
+     "kind": "lecture",
+     "location": "Room 201",
+     "shared_with": [
+      "Ф 26-02 каз қазан",
+      "Ф 26-03 каз қазан"
+     ],
+     "start": "09:00",
+     "text": "Ғылыми зерттеу әдістері №201 Жактаева лек"
+    },
+    {
+     "day": 3,
+     "end": "13:00",
+     "kind": "seminar",
+     "location": "Room 201",
+     "shared_with": [
+      "Ф 26-02 каз қазан"
+     ],
+     "start": "10:00",
+     "text": "ҒЗӘ №201 Жактаева сем"
+    },
+    {
+     "day": 3,
      "end": "18:00",
      "kind": "",
      "location": "Хим фак 323-А",
@@ -5059,6 +5091,29 @@
      "shared_with": [],
      "start": "12:00",
      "text": "Лат. язык Еленова №315"
+    },
+    {
+     "day": 3,
+     "end": "10:00",
+     "kind": "lecture",
+     "location": "Room 201",
+     "shared_with": [
+      "Ф 26-01 каз қазан",
+      "Ф 26-03 каз қазан"
+     ],
+     "start": "09:00",
+     "text": "Ғылыми зерттеу әдістері №201 Жактаева лек"
+    },
+    {
+     "day": 3,
+     "end": "13:00",
+     "kind": "seminar",
+     "location": "Room 201",
+     "shared_with": [
+      "Ф 26-01 каз қазан"
+     ],
+     "start": "10:00",
+     "text": "ҒЗӘ №201 Жактаева сем"
     },
     {
      "day": 3,
@@ -5173,6 +5228,18 @@
     },
     {
      "day": 3,
+     "end": "10:00",
+     "kind": "lecture",
+     "location": "Room 201",
+     "shared_with": [
+      "Ф 26-01 каз қазан",
+      "Ф 26-02 каз қазан"
+     ],
+     "start": "09:00",
+     "text": "Ғылыми зерттеу әдістері №201 Жактаева лек"
+    },
+    {
+     "day": 3,
      "end": "14:00",
      "kind": "",
      "location": "Room 116",
@@ -5209,6 +5276,15 @@
      "shared_with": [],
      "start": "09:00",
      "text": "Анатомия Мукашева №222"
+    },
+    {
+     "day": 5,
+     "end": "16:00",
+     "kind": "seminar",
+     "location": "Room 320",
+     "shared_with": [],
+     "start": "13:00",
+     "text": "ҒЗӘ №320 Жактаева сем"
     }
    ],
    "name": "Ф 26-03 каз қазан",
@@ -5629,10 +5705,10 @@
      "day": 5,
      "end": "18:00",
      "kind": "seminar",
-     "location": "Room 314",
+     "location": "Room 212",
      "shared_with": [],
      "start": "15:00",
-     "text": "Biology sem №314 Alibekova"
+     "text": "Biology sem №212 Alibekova"
     }
    ],
    "name": "M 26-04 eng october",
@@ -5721,6 +5797,15 @@
      "shared_with": [],
      "start": "11:00",
      "text": "Biology sem №314 Alibekova"
+    },
+    {
+     "day": 5,
+     "end": "18:00",
+     "kind": "seminar",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "15:00",
+     "text": "Biology sem №314 Alibekova"
     }
    ],
    "name": "M 26-05 eng october",
@@ -5796,10 +5881,10 @@
      "day": 4,
      "end": "18:00",
      "kind": "seminar",
-     "location": "Room 314",
+     "location": "Room 212",
      "shared_with": [],
      "start": "15:00",
-     "text": "Biology sem №314 Alibekova"
+     "text": "Biology sem №212 Alibekova"
     },
     {
      "day": 5,
