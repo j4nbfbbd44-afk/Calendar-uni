@@ -268,5 +268,905 @@
   "week": "2026-11-23",
   "at": "2026-11-28T07:22:10+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-26-01-rus-povtorniki",
+  "name": "M 26-01 рус (повторники)",
+  "kind": "group_removed",
+  "text": "Group 'M 26-01 рус (повторники)' is no longer in the sheet",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "26-03-kaz",
+  "name": "26-03 каз",
+  "kind": "changed",
+  "text": "Thu 09:00-14:00 ВВП Ахметкалиева Н сим центр  ->  09:00-14:00 ВВП Мергенбаев сим центр",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "den-25-01-eng",
+  "name": "den 25-01 eng",
+  "kind": "changed",
+  "text": "Fri 08:00-10:00 D&H 2: Immun. Akimnyazova №305  ->  08:00-10:00 D&H 2: Immun. Aralbayeva №305",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-22-01-kaz",
+  "name": "Ф 22-01 каз",
+  "kind": "removed",
+  "text": "Thu 10:00-14:00 Рег. лекар средств Картбаева №116",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-22-01-kaz",
+  "name": "Ф 22-01 каз",
+  "kind": "added",
+  "text": "Fri 12:00-16:00 Рег. лекар средств Джиенбаланов №109",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-22-01-rus",
+  "name": "Ф 22-01 рус",
+  "kind": "added",
+  "text": "Wed 13:00-17:00 Фарм. биотех №320 Айтжан",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-24-01-eng",
+  "name": "F 24-01 eng",
+  "kind": "changed",
+  "text": "Wed 14:00-17:00 Pharmacology Baimanova №201  ->  14:00-17:00 Pharmacology Baimanova №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-24-01-kaz",
+  "name": "Ф 24-01 каз",
+  "kind": "removed",
+  "text": "Sat 09:00-12:00 Фармакология №320 Сейталиева",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-24-01-kaz",
+  "name": "Ф 24-01 каз",
+  "kind": "added",
+  "text": "Wed 11:00-14:00 Фармакология №308 Сейталиева",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-kaz",
+  "name": "Ф 26-01 каз",
+  "kind": "removed",
+  "text": "Fri 17:00-20:00 ОАФЧ Кадырова А. №308",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-kaz",
+  "name": "Ф 26-01 каз",
+  "kind": "added",
+  "text": "Wed 10:00-13:00 ОАФЧ Ибышева Н. №320",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "changed",
+  "text": "Wed 13:00-17:00 Анатомия Мукашева №220  ->  13:00-14:00 Анатомия Ибышева Н. №220",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "removed",
+  "text": "Sat 12:00-14:00 Анатомия Ибышева Н. №202",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "added",
+  "text": "Wed 14:00-17:00 Анатомия Ибышева Н. №321",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "added",
+  "text": "Sat 08:00-09:00 Ғылыми зерттеу әдістері №201 Божбанбаева лек",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "added",
+  "text": "Sat 09:00-12:00 ҒЗӘ №201 Божбанбаева сем",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "added",
+  "text": "Sat 13:00-15:00 Анатомия Ибышева Н. №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-mag-qazan",
+  "name": "Ф 26-01 маг қазан",
+  "kind": "removed",
+  "text": "Fri 10:00-13:00 Клин. стат әдіс Уалиева А.Сим центр",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-mag-qazan",
+  "name": "Ф 26-01 маг қазан",
+  "kind": "removed",
+  "text": "Sat 14:00-17:00 Фармаконадзор Сейталиева №308",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-mag-qazan",
+  "name": "Ф 26-01 маг қазан",
+  "kind": "added",
+  "text": "Wed 15:00-18:00 Фармаконадзор Сейталиева №308",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-01-mag-qazan",
+  "name": "Ф 26-01 маг қазан",
+  "kind": "added",
+  "text": "Fri 15:00-18:00 Клин. стат әдіс Уалиева А.Сим центр",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "removed",
+  "text": "Fri 13:00-17:00 Анатомия Ешим №202",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "added",
+  "text": "Thu 14:00-18:00 Анатомия Ибышева Н. №202",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "added",
+  "text": "Sat 08:00-09:00 Ғылыми зерттеу әдістері №201 Божбанбаева лек",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "added",
+  "text": "Sat 09:00-12:00 ҒЗӘ №201 Божбанбаева сем",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-03-kaz-qazan",
+  "name": "Ф 26-03 каз қазан",
+  "kind": "changed",
+  "text": "Sat 08:00-12:00 Анатомия Мукашева №222  ->  08:00-09:00 Ғылыми зерттеу әдістері №201 Божбанбаева лек",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-03-kaz-qazan",
+  "name": "Ф 26-03 каз қазан",
+  "kind": "removed",
+  "text": "Fri 13:00-17:00 Анатомия Мукашева №308",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-03-kaz-qazan",
+  "name": "Ф 26-03 каз қазан",
+  "kind": "added",
+  "text": "Thu 10:00-14:00 Анатомия Мукашева №116",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-03-kaz-qazan",
+  "name": "Ф 26-03 каз қазан",
+  "kind": "added",
+  "text": "Fri 09:00-12:00 ҒЗӘ №308 Джиенбаланов сем",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "f-26-03-kaz-qazan",
+  "name": "Ф 26-03 каз қазан",
+  "kind": "added",
+  "text": "Sat 09:00-13:00 Анатомия Мукашева №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-01-kaz",
+  "name": "M 25-01 каз",
+  "kind": "removed",
+  "text": "Sat 12:00-16:00 МиФ анат Мукашева №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-01-kaz",
+  "name": "M 25-01 каз",
+  "kind": "added",
+  "text": "Sat 13:00-17:00 МиФ анат Мукашева №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-01-rus",
+  "name": "M 25-01 рус",
+  "kind": "removed",
+  "text": "Sat 08:00-12:00 МиФ анат Ибышева №311",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-01-rus",
+  "name": "M 25-01 рус",
+  "kind": "removed",
+  "text": "Sat 12:00-14:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-01-rus",
+  "name": "M 25-01 рус",
+  "kind": "added",
+  "text": "Thu 09:00-13:00 МиФ анат Ибышева №307",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-01-rus",
+  "name": "M 25-01 рус",
+  "kind": "added",
+  "text": "Sat 11:00-13:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "removed",
+  "text": "Tue 13:00-16:00 D&H: Biochem Yeszhanova №201",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "added",
+  "text": "Mon 14:00-17:00 D&H: Biochem Yeszhanova №211",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "removed",
+  "text": "Sat 08:00-11:00 D&H: Biochem Yeszhanova №212",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "added",
+  "text": "Mon 08:00-11:00 D&H: Biochem Yeszhanova №211",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Wed 08:00-11:00 D&H: Immun. Akimnyazova №205",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Wed 09:00-11:00 D&H: Immun. Akimnyazova №205",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Wed 11:00-12:00 D&H: Immun. Akimnyazova №313",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "changed",
+  "text": "Wed 14:00-17:00 D&H: Immun. Sarsenova №222  ->  14:00-17:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Mon 14:00-16:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Thu 12:00-15:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "added",
+  "text": "Mon 15:00-17:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "added",
+  "text": "Thu 13:00-15:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "removed",
+  "text": "Mon 09:00-11:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "removed",
+  "text": "Thu 09:00-12:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "added",
+  "text": "Mon 10:00-12:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "added",
+  "text": "Thu 11:00-13:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-26-01-kaz",
+  "name": "M 26-01 каз",
+  "kind": "removed",
+  "text": "Sat 11:00-14:00 М2С хим №315 Аканова",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-26-01-kaz",
+  "name": "M 26-01 каз",
+  "kind": "added",
+  "text": "Sat 08:00-11:00 М2С био №212 Толенова",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "removed",
+  "text": "Mon 14:00-15:00 Қазақ тілі Асенова А. Х. Мехмат 10Б-1 ауд",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "added",
+  "text": "Mon 13:00-14:00 Қазақ тілі Асенова А. Х. Мехмат 10Б-1 ауд",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "changed",
+  "text": "Wed 14:00-15:00 Қазақ тілі Моминов Н. 105 ауд  ->  14:00-15:00 Қазақ тілі Моминов Н. №105 ауд",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "added",
+  "text": "Sat 15:00-18:00 Biology sem №314 Alibekova",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "changed",
+  "text": "Wed 15:00-16:00 Қазақ тілі Моминов Н. 105 ауд  ->  15:00-16:00 Қазақ тілі Моминов Н. №105 ауд",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-01-eng",
+  "name": "M spring 25-01 eng",
+  "kind": "changed",
+  "text": "Mon 15:00-17:00 D&D micro lecture Sharipova №311  ->  15:00-16:00 D&D micro lecture Sharipova №311",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-01-eng",
+  "name": "M spring 25-01 eng",
+  "kind": "removed",
+  "text": "Mon 17:00-19:00 MBP lec Dushimova №204",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-01-eng",
+  "name": "M spring 25-01 eng",
+  "kind": "removed",
+  "text": "Wed 08:00-10:00 D&D imm Shayakhmetova №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-01-eng",
+  "name": "M spring 25-01 eng",
+  "kind": "removed",
+  "text": "Thu 08:00-10:00 D&D micro sem Sharipova №309",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-01-eng",
+  "name": "M spring 25-01 eng",
+  "kind": "removed",
+  "text": "Thu 10:00-12:00 MBP gen Dushimova №201",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-01-eng",
+  "name": "M spring 25-01 eng",
+  "kind": "added",
+  "text": "Mon 16:00-18:00 MBP lec Dushimova №201",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-01-eng",
+  "name": "M spring 25-01 eng",
+  "kind": "added",
+  "text": "Tue 16:00-18:00 MBP gen Dushimova №204",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-01-eng",
+  "name": "M spring 25-01 eng",
+  "kind": "added",
+  "text": "Wed 09:00-10:00 D&D imm Shayakhmetova №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-01-eng",
+  "name": "M spring 25-01 eng",
+  "kind": "added",
+  "text": "Thu 11:00-12:00 D&D micro sem Sharipova №309",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-02-eng",
+  "name": "M spring 25-02 eng",
+  "kind": "changed",
+  "text": "Mon 15:00-17:00 D&D micro lecture Sharipova №311  ->  15:00-16:00 D&D micro lecture Sharipova №311",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-02-eng",
+  "name": "M spring 25-02 eng",
+  "kind": "changed",
+  "text": "Tue 13:00-15:00 D&D imm Shayakhmetova №222  ->  13:00-14:00 D&D imm Shayakhmetova №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-02-eng",
+  "name": "M spring 25-02 eng",
+  "kind": "changed",
+  "text": "Thu 12:00-14:00 MBP gen Dushimova №201  ->  12:00-13:00 D&D micro sem Sharipova №309",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-02-eng",
+  "name": "M spring 25-02 eng",
+  "kind": "removed",
+  "text": "Mon 17:00-19:00 MBP lec Dushimova №204",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-02-eng",
+  "name": "M spring 25-02 eng",
+  "kind": "removed",
+  "text": "Thu 10:00-12:00 D&D micro sem Sharipova №309",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-02-eng",
+  "name": "M spring 25-02 eng",
+  "kind": "removed",
+  "text": "Sat 12:00-14:00 MBP pharma sem Seitalieva №220",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-02-eng",
+  "name": "M spring 25-02 eng",
+  "kind": "added",
+  "text": "Mon 16:00-18:00 MBP lec Dushimova №201",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-02-eng",
+  "name": "M spring 25-02 eng",
+  "kind": "added",
+  "text": "Tue 11:00-13:00 MBP gen Dushimova №204",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-02-eng",
+  "name": "M spring 25-02 eng",
+  "kind": "added",
+  "text": "Fri 09:00-11:00 MBP pharma sem Seitalieva №316",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "changed",
+  "text": "Mon 15:00-17:00 D&D micro lecture Sharipova №311  ->  15:00-16:00 D&D micro lecture Sharipova №311",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "removed",
+  "text": "Mon 17:00-19:00 MBP lec Dushimova №204",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "removed",
+  "text": "Tue 15:00-17:00 D&D imm Shayakhmetova №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "removed",
+  "text": "Thu 12:00-14:00 D&D micro sem Sharipova №309",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "removed",
+  "text": "Thu 14:00-16:00 MBP gen Dushimova №201",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "removed",
+  "text": "Sat 12:00-14:00 MBP pharma sem Seitalieva №220",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "added",
+  "text": "Mon 16:00-18:00 MBP lec Dushimova №201",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "added",
+  "text": "Tue 12:00-13:00 D&D imm Shayakhmetova №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "added",
+  "text": "Tue 13:00-15:00 MBP gen Dushimova №204",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "added",
+  "text": "Thu 13:00-14:00 D&D micro sem Sharipova №309",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-25-03-eng",
+  "name": "M spring 25-03 eng",
+  "kind": "added",
+  "text": "Fri 11:00-13:00 MBP pharma sem Seitalieva №316",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-26-01-eng",
+  "name": "M spring 26-01 eng",
+  "kind": "changed",
+  "text": "Sat 13:00-15:00 FM&P: Biophys Rakhimzhan №204  ->  13:00-15:00 FM&P: Histo Yedilova №204",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-26-01-eng",
+  "name": "M spring 26-01 eng",
+  "kind": "removed",
+  "text": "Tue 09:00-12:00 Mol. Biol. & Genet. Bio Tolenova №212",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-26-01-eng",
+  "name": "M spring 26-01 eng",
+  "kind": "removed",
+  "text": "Tue 12:00-13:00 Mol. Biol. & Genet. Bio Tolenova №301",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-26-01-eng",
+  "name": "M spring 26-01 eng",
+  "kind": "added",
+  "text": "Tue 08:00-12:00 Mol. Biol. & Genet. Bio Tolenova №212",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-26-02-eng",
+  "name": "M spring 26-02 eng",
+  "kind": "changed",
+  "text": "Thu 09:00-11:00 FM&P: Biophys Rakhimzhan №221  ->  09:00-11:00 FM&P: Histo Yedilova №221",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-26-02-eng",
+  "name": "M spring 26-02 eng",
+  "kind": "removed",
+  "text": "Mon 11:00-14:00 Microbiol. & Parasitol. Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-26-02-eng",
+  "name": "M spring 26-02 eng",
+  "kind": "added",
+  "text": "Mon 12:00-15:00 Microbiol. & Parasitol. Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "m-spring-26-03-eng",
+  "name": "M spring 26-03 eng",
+  "kind": "changed",
+  "text": "Sat 11:00-13:00 FM&P: Biophys Rakhimzhan №204  ->  11:00-13:00 FM&P: Histo Yedilova №204",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "stom-25-01-rus",
+  "name": "стом 25-01 рус",
+  "kind": "removed",
+  "text": "Thu 09:00-11:00 МЗиЗ 2: Иммун. Суюнбай №303",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "stom-25-01-rus",
+  "name": "стом 25-01 рус",
+  "kind": "removed",
+  "text": "Fri 16:00-18:00 МЗиЗ 2: Иммун. Суюнбай №321",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "stom-25-01-rus",
+  "name": "стом 25-01 рус",
+  "kind": "added",
+  "text": "Thu 08:00-10:00 МЗиЗ 2: Иммун. Аралбаева №222",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
+ },
+ {
+  "group": "stom-25-01-rus",
+  "name": "стом 25-01 рус",
+  "kind": "added",
+  "text": "Fri 10:00-12:00 МЗиЗ 2: Иммун. Аралбаева №305",
+  "week": "2026-11-30",
+  "at": "2026-11-29T10:57:45+00:00",
+  "why": "new week vs 2026-11-23"
  }
 ]
