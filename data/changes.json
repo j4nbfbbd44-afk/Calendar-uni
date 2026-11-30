@@ -1384,5 +1384,59 @@
   "week": "2026-11-30",
   "at": "2026-11-30T13:28:58+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "removed",
+  "text": "Tue 12:00-15:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-11-30T17:12:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "added",
+  "text": "Sat 12:00-15:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-11-30T17:12:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Tue 15:00-17:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-11-30T17:12:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "added",
+  "text": "Thu 16:00-18:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-11-30T17:12:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "removed",
+  "text": "Tue 17:00-19:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-11-30T17:12:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "added",
+  "text": "Sat 15:00-17:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-11-30T17:12:17+00:00",
+  "why": "updated"
  }
 ]
