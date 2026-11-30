@@ -5797,15 +5797,6 @@
      "shared_with": [],
      "start": "11:00",
      "text": "Biology sem №314 Alibekova"
-    },
-    {
-     "day": 5,
-     "end": "18:00",
-     "kind": "seminar",
-     "location": "Room 314",
-     "shared_with": [],
-     "start": "15:00",
-     "text": "Biology sem №314 Alibekova"
     }
    ],
    "name": "M 26-05 eng october",
@@ -6830,6 +6821,15 @@
      "shared_with": [],
      "start": "15:00",
      "text": "Фармаконадзор Сейталиева №308"
+    },
+    {
+     "day": 3,
+     "end": "15:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "12:00",
+     "text": "Орг и план нау ис в фарм Усатаева Г. №311"
     },
     {
      "day": 4,

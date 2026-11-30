@@ -1366,5 +1366,23 @@
   "week": "2026-11-30",
   "at": "2026-11-30T11:18:50+00:00",
   "why": "updated"
+ },
+ {
+  "group": "f-26-01-mag-qazan",
+  "name": "Ф 26-01 маг қазан",
+  "kind": "added",
+  "text": "Thu 12:00-15:00 Орг и план нау ис в фарм Усатаева Г. №311",
+  "week": "2026-11-30",
+  "at": "2026-11-30T13:28:58+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "removed",
+  "text": "Sat 15:00-18:00 Biology sem №314 Alibekova",
+  "week": "2026-11-30",
+  "at": "2026-11-30T13:28:58+00:00",
+  "why": "updated"
  }
 ]
