@@ -1312,5 +1312,41 @@
   "week": "2026-11-30",
   "at": "2026-11-29T13:07:25+00:00",
   "why": "updated"
+ },
+ {
+  "group": "f-26-01-kaz",
+  "name": "Ф 26-01 каз",
+  "kind": "changed",
+  "text": "Mon 08:00-11:00 Лат. язык Еленова №106  ->  08:00-11:00 Лат. язык Еленова №116",
+  "week": "2026-11-30",
+  "at": "2026-11-30T07:44:18+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "f-26-01-kaz",
+  "name": "Ф 26-01 каз",
+  "kind": "changed",
+  "text": "Wed 08:00-10:00 Лат. язык Еленова №106  ->  08:00-10:00 Лат. язык Еленова №117",
+  "week": "2026-11-30",
+  "at": "2026-11-30T07:44:18+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "removed",
+  "text": "Mon 12:00-15:00 Biology №212 sem Kamalova",
+  "week": "2026-11-30",
+  "at": "2026-11-30T07:44:18+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "added",
+  "text": "Thu 08:00-11:00 Biology №309 sem Kamalova",
+  "week": "2026-11-30",
+  "at": "2026-11-30T07:44:18+00:00",
+  "why": "updated"
  }
 ]
