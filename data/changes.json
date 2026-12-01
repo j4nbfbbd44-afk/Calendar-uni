@@ -1438,5 +1438,77 @@
   "week": "2026-11-30",
   "at": "2026-11-30T17:12:17+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Fri 08:00-11:00 M&P: Anat. Sharipova №212",
+  "week": "2026-11-30",
+  "at": "2026-12-01T10:43:44+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Fri 11:00-12:00 M&P: Anat. Sharipova №209",
+  "week": "2026-11-30",
+  "at": "2026-12-01T10:43:44+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Wed 15:00-17:00 M&P: Anat. Sharipova №212",
+  "week": "2026-11-30",
+  "at": "2026-12-01T10:43:44+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Sat 13:00-14:00 M&P: Anat. Sharipova №212",
+  "week": "2026-11-30",
+  "at": "2026-12-01T10:43:44+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Sat 14:00-15:00 M&P: Anat. Sharipova №209",
+  "week": "2026-11-30",
+  "at": "2026-12-01T10:43:44+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "changed",
+  "text": "Tue 14:00-17:00 D&H: Biochem Aitzhan №209  ->  14:00-16:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-12-01T10:43:44+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "removed",
+  "text": "Fri 09:00-11:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-12-01T10:43:44+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "added",
+  "text": "Fri 08:00-11:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-11-30",
+  "at": "2026-12-01T10:43:44+00:00",
+  "why": "updated"
  }
 ]
