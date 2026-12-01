@@ -3022,10 +3022,10 @@
      "day": 5,
      "end": "14:00",
      "kind": "",
-     "location": "Room 212",
+     "location": "Room 211",
      "shared_with": [],
      "start": "13:00",
-     "text": "M&P: Anat. Sharipova №212"
+     "text": "M&P: Anat. Sharipova №211"
     },
     {
      "day": 5,
@@ -3384,15 +3384,6 @@
      "text": "M&P: Histo Sherelkhan №316"
     },
     {
-     "day": 2,
-     "end": "17:00",
-     "kind": "",
-     "location": "Room 220",
-     "shared_with": [],
-     "start": "14:00",
-     "text": "D&H: Immun. Sarsenova №220"
-    },
-    {
      "day": 3,
      "end": "11:00",
      "kind": "lecture",
@@ -3412,11 +3403,20 @@
     },
     {
      "day": 3,
-     "end": "18:00",
+     "end": "19:00",
      "kind": "",
      "location": "Room 220",
      "shared_with": [],
      "start": "16:00",
+     "text": "D&H: Immun. Sarsenova №220"
+    },
+    {
+     "day": 4,
+     "end": "13:00",
+     "kind": "",
+     "location": "Room 220",
+     "shared_with": [],
+     "start": "11:00",
      "text": "D&H: Immun. Sarsenova №220"
     },
     {
@@ -3489,15 +3489,6 @@
      "text": "D&H: Biochem Aitzhan №209"
     },
     {
-     "day": 2,
-     "end": "13:00",
-     "kind": "",
-     "location": "Room 220",
-     "shared_with": [],
-     "start": "10:00",
-     "text": "D&H: Immun. Sarsenova №220"
-    },
-    {
      "day": 3,
      "end": "11:00",
      "kind": "lecture",
@@ -3555,6 +3546,15 @@
      ],
      "start": "16:00",
      "text": "Physical Training sports complex"
+    },
+    {
+     "day": 5,
+     "end": "15:00",
+     "kind": "",
+     "location": "Room 220",
+     "shared_with": [],
+     "start": "12:00",
+     "text": "D&H: Immun. Sarsenova №220"
     }
    ],
    "name": "M 25-17 eng",
@@ -5085,12 +5085,12 @@
      "day": 1,
      "end": "20:00",
      "kind": "",
-     "location": "Room 201",
+     "location": "Room 204",
      "shared_with": [
       "Ф 26-03 каз қазан"
      ],
      "start": "17:00",
-     "text": "Қазақ (орыс) тілі Нурмолдаев Д. №201"
+     "text": "Қазақ (орыс) тілі Нурмолдаев Д. №204"
     },
     {
      "day": 2,
@@ -5219,12 +5219,12 @@
      "day": 1,
      "end": "20:00",
      "kind": "",
-     "location": "Room 201",
+     "location": "Room 204",
      "shared_with": [
       "Ф 26-02 каз қазан"
      ],
      "start": "17:00",
-     "text": "Қазақ (орыс) тілі Нурмолдаев Д. №201"
+     "text": "Қазақ (орыс) тілі Нурмолдаев Д. №204"
     },
     {
      "day": 2,
@@ -6050,6 +6050,17 @@
      "text": "ИК Дауытбекова ФМО малый зал"
     },
     {
+     "day": 1,
+     "end": "17:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [
+      "26-02 каз"
+     ],
+     "start": "15:00",
+     "text": "Қазақ тілі Нурмолдаев Д. 106 ауд"
+    },
+    {
      "day": 2,
      "end": "12:00",
      "kind": "",
@@ -6129,6 +6140,17 @@
      "text": "ИК сем Дауытбекова ФМО малый зал"
     },
     {
+     "day": 1,
+     "end": "17:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [
+      "26-01 каз"
+     ],
+     "start": "15:00",
+     "text": "Қазақ тілі Нурмолдаев Д. 106 ауд"
+    },
+    {
      "day": 2,
      "end": "11:00",
      "kind": "",
@@ -6206,6 +6228,15 @@
      "shared_with": [],
      "start": "08:00",
      "text": "М2С био Урнеш №112"
+    },
+    {
+     "day": 2,
+     "end": "17:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [],
+     "start": "15:00",
+     "text": "Қазақ тілі Нурмолдаев Д. 106 ауд"
     },
     {
      "day": 3,
@@ -6303,6 +6334,15 @@
      "shared_with": [],
      "start": "15:00",
      "text": "М2С био Урнеш №105"
+    },
+    {
+     "day": 4,
+     "end": "17:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [],
+     "start": "15:00",
+     "text": "Қазақ тілі Нурмолдаев Д. 106 ауд"
     }
    ],
    "name": "26-04 каз",
@@ -6373,6 +6413,15 @@
      "shared_with": [],
      "start": "11:00",
      "text": "М2С био Урнеш №105"
+    },
+    {
+     "day": 3,
+     "end": "17:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [],
+     "start": "15:00",
+     "text": "Қазақ тілі Нурмолдаев Д. 106 ауд"
     },
     {
      "day": 4,
