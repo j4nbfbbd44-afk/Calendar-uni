@@ -1627,5 +1627,32 @@
   "week": "2026-11-30",
   "at": "2026-12-01T14:13:36+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "changed",
+  "text": "Sat 13:00-14:00 M&P: Anat. Sharipova №211  ->  13:00-17:00 M&P: Anat. Sharipova №202",
+  "week": "2026-11-30",
+  "at": "2026-12-02T08:32:54+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Wed 15:00-17:00 M&P: Anat. Sharipova №212",
+  "week": "2026-11-30",
+  "at": "2026-12-02T08:32:54+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Sat 14:00-15:00 M&P: Anat. Sharipova №209",
+  "week": "2026-11-30",
+  "at": "2026-12-02T08:32:54+00:00",
+  "why": "updated"
  }
 ]

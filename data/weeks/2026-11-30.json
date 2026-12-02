@@ -2961,15 +2961,6 @@
      "text": "D&H: Biochem Tastanbekov №209"
     },
     {
-     "day": 2,
-     "end": "17:00",
-     "kind": "",
-     "location": "Room 212",
-     "shared_with": [],
-     "start": "15:00",
-     "text": "M&P: Anat. Sharipova №212"
-    },
-    {
      "day": 3,
      "end": "11:00",
      "kind": "lecture",
@@ -3020,21 +3011,12 @@
     },
     {
      "day": 5,
-     "end": "14:00",
+     "end": "17:00",
      "kind": "",
-     "location": "Room 211",
+     "location": "Room 202",
      "shared_with": [],
      "start": "13:00",
-     "text": "M&P: Anat. Sharipova №211"
-    },
-    {
-     "day": 5,
-     "end": "15:00",
-     "kind": "",
-     "location": "Room 209",
-     "shared_with": [],
-     "start": "14:00",
-     "text": "M&P: Anat. Sharipova №209"
+     "text": "M&P: Anat. Sharipova №202"
     }
    ],
    "name": "M 25-12 eng",
