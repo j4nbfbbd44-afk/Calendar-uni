@@ -1654,5 +1654,77 @@
   "week": "2026-11-30",
   "at": "2026-12-02T08:32:54+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "removed",
+  "text": "Thu 12:00-16:00 M&P: Histo Yedilova №204",
+  "week": "2026-11-30",
+  "at": "2026-12-02T16:26:57+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "added",
+  "text": "Sat 08:00-12:00 M&P: Histo Yedilova №204",
+  "week": "2026-11-30",
+  "at": "2026-12-02T16:26:57+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-spring-26-01-eng",
+  "name": "M spring 26-01 eng",
+  "kind": "removed",
+  "text": "Sat 13:00-15:00 FM&P: Histo Yedilova №204",
+  "week": "2026-11-30",
+  "at": "2026-12-02T16:26:57+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-spring-26-01-eng",
+  "name": "M spring 26-01 eng",
+  "kind": "added",
+  "text": "Sat 14:00-16:00 FM&P: Histo Yedilova №204",
+  "week": "2026-11-30",
+  "at": "2026-12-02T16:26:57+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-spring-26-02-eng",
+  "name": "M spring 26-02 eng",
+  "kind": "removed",
+  "text": "Thu 09:00-11:00 FM&P: Histo Yedilova №221",
+  "week": "2026-11-30",
+  "at": "2026-12-02T16:26:57+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-spring-26-02-eng",
+  "name": "M spring 26-02 eng",
+  "kind": "added",
+  "text": "Sat 16:00-18:00 FM&P: Histo Yedilova №204",
+  "week": "2026-11-30",
+  "at": "2026-12-02T16:26:57+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-spring-26-03-eng",
+  "name": "M spring 26-03 eng",
+  "kind": "removed",
+  "text": "Sat 11:00-13:00 FM&P: Histo Yedilova №204",
+  "week": "2026-11-30",
+  "at": "2026-12-02T16:26:57+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-spring-26-03-eng",
+  "name": "M spring 26-03 eng",
+  "kind": "added",
+  "text": "Sat 12:00-14:00 FM&P: Histo Yedilova №204",
+  "week": "2026-11-30",
+  "at": "2026-12-02T16:26:57+00:00",
+  "why": "updated"
  }
 ]
