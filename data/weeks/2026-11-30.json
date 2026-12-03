@@ -1779,10 +1779,10 @@
      "day": 4,
      "end": "13:00",
      "kind": "",
-     "location": "Room 204",
+     "location": "Room 221",
      "shared_with": [],
      "start": "09:00",
-     "text": "M&P: Histo Yedilova №204"
+     "text": "M&P: Histo Yedilova №221"
     },
     {
      "day": 4,
@@ -1867,12 +1867,12 @@
     },
     {
      "day": 4,
-     "end": "11:00",
+     "end": "13:00",
      "kind": "",
-     "location": "Room 220",
+     "location": "Room 204",
      "shared_with": [],
-     "start": "09:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "start": "11:00",
+     "text": "D&H: Immun. Sarybayeva №204"
     },
     {
      "day": 4,
@@ -2427,10 +2427,10 @@
      "day": 4,
      "end": "11:00",
      "kind": "",
-     "location": "Room 309",
+     "location": "Room 204",
      "shared_with": [],
      "start": "08:00",
-     "text": "D&H: Immun. Sarybayeva №309"
+     "text": "D&H: Immun. Sarybayeva №204"
     },
     {
      "day": 4,
@@ -2526,10 +2526,10 @@
      "day": 4,
      "end": "13:00",
      "kind": "",
-     "location": "Room 309",
+     "location": "Room 204",
      "shared_with": [],
      "start": "11:00",
-     "text": "D&H: Immun. Sarybayeva №309"
+     "text": "D&H: Immun. Sarybayeva №204"
     },
     {
      "day": 4,
@@ -3177,10 +3177,10 @@
      "day": 4,
      "end": "15:00",
      "kind": "",
-     "location": "Room 220",
+     "location": "Room 201",
      "shared_with": [],
      "start": "13:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "text": "D&H: Immun. Akimnyazova №201"
     },
     {
      "day": 4,
@@ -3264,10 +3264,10 @@
      "day": 4,
      "end": "15:00",
      "kind": "",
-     "location": "Room 221",
+     "location": "Room 201",
      "shared_with": [],
      "start": "10:00",
-     "text": "D&H: Immun. Akimnyazova №221"
+     "text": "D&H: Immun. Akimnyazova №201"
     },
     {
      "day": 4,
@@ -3376,12 +3376,12 @@
     },
     {
      "day": 4,
-     "end": "13:00",
+     "end": "10:00",
      "kind": "",
-     "location": "Room 220",
+     "location": "Room 204",
      "shared_with": [],
-     "start": "11:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "start": "08:00",
+     "text": "D&H: Immun. Sarybayeva №204"
     },
     {
      "day": 4,
@@ -3492,10 +3492,10 @@
      "day": 4,
      "end": "13:00",
      "kind": "",
-     "location": "Room 220",
+     "location": "Room 201",
      "shared_with": [],
      "start": "11:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "text": "D&H: Immun. Akimnyazova №201"
     },
     {
      "day": 4,
@@ -4965,11 +4965,20 @@
     },
     {
      "day": 4,
+     "end": "13:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "11:00",
+     "text": "Лат. язык Еленова №309"
+    },
+    {
+     "day": 4,
      "end": "14:00",
      "kind": "",
      "location": "Room 201",
      "shared_with": [],
-     "start": "11:00",
+     "start": "13:00",
      "text": "Лат. язык Еленова №201"
     },
     {
@@ -5092,10 +5101,10 @@
      "day": 4,
      "end": "11:00",
      "kind": "",
-     "location": "Room 201",
+     "location": "Room 221",
      "shared_with": [],
      "start": "08:00",
-     "text": "Лат. язык Еленова №201"
+     "text": "Лат. язык Еленова №221"
     },
     {
      "day": 5,
