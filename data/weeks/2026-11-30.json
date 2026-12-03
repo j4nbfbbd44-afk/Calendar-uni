@@ -1858,15 +1858,6 @@
     },
     {
      "day": 3,
-     "end": "12:00",
-     "kind": "",
-     "location": "Room 220",
-     "shared_with": [],
-     "start": "09:00",
-     "text": "D&H: Immun. Sarsenova №220"
-    },
-    {
-     "day": 3,
      "end": "16:00",
      "kind": "",
      "location": "Room 205",
@@ -3384,15 +3375,6 @@
      "text": "D&H: Biochem Aitzhan №209"
     },
     {
-     "day": 3,
-     "end": "19:00",
-     "kind": "",
-     "location": "Room 220",
-     "shared_with": [],
-     "start": "16:00",
-     "text": "D&H: Immun. Sarsenova №220"
-    },
-    {
      "day": 4,
      "end": "13:00",
      "kind": "",
@@ -3583,15 +3565,6 @@
      "shared_with": [],
      "start": "11:00",
      "text": "D&H: Biochem Aitzhan №209"
-    },
-    {
-     "day": 3,
-     "end": "16:00",
-     "kind": "",
-     "location": "Room 220",
-     "shared_with": [],
-     "start": "13:00",
-     "text": "D&H: Immun. Sarsenova №220"
     },
     {
      "day": 4,
@@ -5331,11 +5304,11 @@
     },
     {
      "day": 3,
-     "end": "15:00",
+     "end": "13:00",
      "kind": "",
      "location": "Room 212",
      "shared_with": [],
-     "start": "11:00",
+     "start": "09:00",
      "text": "М2С био №212 Толенова"
     },
     {

@@ -1744,5 +1744,50 @@
   "week": "2026-11-30",
   "at": "2026-12-03T06:28:22+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-02-eng",
+  "name": "M 25-02 eng",
+  "kind": "removed",
+  "text": "Thu 09:00-12:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-12-03T10:49:28+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Thu 16:00-19:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-12-03T10:49:28+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "removed",
+  "text": "Thu 13:00-16:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-11-30",
+  "at": "2026-12-03T10:49:28+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-01-kaz",
+  "name": "M 26-01 каз",
+  "kind": "removed",
+  "text": "Thu 11:00-15:00 М2С био №212 Толенова",
+  "week": "2026-11-30",
+  "at": "2026-12-03T10:49:28+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-01-kaz",
+  "name": "M 26-01 каз",
+  "kind": "added",
+  "text": "Thu 09:00-13:00 М2С био №212 Толенова",
+  "week": "2026-11-30",
+  "at": "2026-12-03T10:49:28+00:00",
+  "why": "updated"
  }
 ]
