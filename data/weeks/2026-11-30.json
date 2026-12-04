@@ -1777,11 +1777,20 @@
     },
     {
      "day": 4,
+     "end": "11:00",
+     "kind": "",
+     "location": "Room 212",
+     "shared_with": [],
+     "start": "09:00",
+     "text": "M&P: Histo Yedilova №212"
+    },
+    {
+     "day": 4,
      "end": "13:00",
      "kind": "",
      "location": "Room 221",
      "shared_with": [],
-     "start": "09:00",
+     "start": "11:00",
      "text": "M&P: Histo Yedilova №221"
     },
     {
