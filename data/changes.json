@@ -1933,5 +1933,32 @@
   "week": "2026-11-30",
   "at": "2026-12-04T07:32:10+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "changed",
+  "text": "Sat 12:00-15:00 D&H: Immun. Sarsenova №220  ->  12:00-15:00 D&H: Immun. Sarybayeva №201",
+  "week": "2026-11-30",
+  "at": "2026-12-04T09:20:13+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "changed",
+  "text": "Sat 12:00-15:00 D&H: Immun. Sarsenova №220  ->  12:00-15:00 D&H: Immun. Sarybayeva №201",
+  "week": "2026-11-30",
+  "at": "2026-12-04T09:20:13+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "changed",
+  "text": "Sat 15:00-17:00 D&H: Immun. Sarsenova №220  ->  15:00-17:00 D&H: Immun. Sarybayeva №201",
+  "week": "2026-11-30",
+  "at": "2026-12-04T09:20:13+00:00",
+  "why": "updated"
  }
 ]

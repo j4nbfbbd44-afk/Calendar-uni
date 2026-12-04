@@ -3218,10 +3218,10 @@
      "day": 5,
      "end": "15:00",
      "kind": "",
-     "location": "Room 220",
+     "location": "Room 201",
      "shared_with": [],
      "start": "12:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "text": "D&H: Immun. Sarybayeva №201"
     }
    ],
    "name": "M 25-14 eng",
@@ -3524,10 +3524,10 @@
      "day": 5,
      "end": "15:00",
      "kind": "",
-     "location": "Room 220",
+     "location": "Room 201",
      "shared_with": [],
      "start": "12:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "text": "D&H: Immun. Sarybayeva №201"
     }
    ],
    "name": "M 25-17 eng",
@@ -3620,10 +3620,10 @@
      "day": 5,
      "end": "17:00",
      "kind": "",
-     "location": "Room 220",
+     "location": "Room 201",
      "shared_with": [],
      "start": "15:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "text": "D&H: Immun. Sarybayeva №201"
     }
    ],
    "name": "M 25-18 eng",
