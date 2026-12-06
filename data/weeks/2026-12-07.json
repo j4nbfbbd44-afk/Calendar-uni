@@ -1255,7 +1255,7 @@
      "kind": "",
      "location": "Room 221",
      "shared_with": [],
-     "start": "09:00",
+     "start": "10:00",
      "text": "МЗиЗ иммун Кульниязова №221"
     },
     {
@@ -1364,7 +1364,7 @@
      "kind": "",
      "location": "Room 221",
      "shared_with": [],
-     "start": "09:00",
+     "start": "10:00",
      "text": "МЗиЗ иммун Кульниязова №221"
     },
     {
@@ -1469,7 +1469,7 @@
    "events": [
     {
      "day": 0,
-     "end": "16:00",
+     "end": "15:00",
      "kind": "",
      "location": "Room 221",
      "shared_with": [],
