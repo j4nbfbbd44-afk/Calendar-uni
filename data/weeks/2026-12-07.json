@@ -696,6 +696,15 @@
     },
     {
      "day": 4,
+     "end": "11:00",
+     "kind": "",
+     "location": "Room 212",
+     "shared_with": [],
+     "start": "09:00",
+     "text": "MBP Biochem Yeszhanova №212"
+    },
+    {
+     "day": 4,
      "end": "16:20",
      "kind": "pe",
      "location": "спорт комплекс",
@@ -830,6 +839,15 @@
     },
     {
      "day": 4,
+     "end": "13:00",
+     "kind": "",
+     "location": "Room 212",
+     "shared_with": [],
+     "start": "11:00",
+     "text": "MBP Biochem Yeszhanova №212"
+    },
+    {
+     "day": 4,
      "end": "16:20",
      "kind": "pe",
      "location": "спорт комплекс",
@@ -952,6 +970,15 @@
      "shared_with": [],
      "start": "13:00",
      "text": "D&D micro sem Sharipova №309"
+    },
+    {
+     "day": 3,
+     "end": "16:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "14:00",
+     "text": "MBP Biochem Yeszhanova №307"
     },
     {
      "day": 4,
