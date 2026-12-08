@@ -3121,5 +3121,23 @@
   "week": "2026-12-07",
   "at": "2026-12-07T09:38:16+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-spring-26-01-eng",
+  "name": "M spring 26-01 eng",
+  "kind": "removed",
+  "text": "Tue 08:00-12:00 Mol. Biol. & Genet. Bio Tolenova №212",
+  "week": "2026-12-07",
+  "at": "2026-12-08T03:06:04+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-spring-26-01-eng",
+  "name": "M spring 26-01 eng",
+  "kind": "added",
+  "text": "Tue 10:00-14:00 Mol. Biol. & Genet. Bio Tolenova №212",
+  "week": "2026-12-07",
+  "at": "2026-12-08T03:06:04+00:00",
+  "why": "updated"
  }
 ]
