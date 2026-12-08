@@ -2701,10 +2701,10 @@
      "day": 5,
      "end": "12:00",
      "kind": "",
-     "location": "Room 311",
+     "location": "Room 315",
      "shared_with": [],
      "start": "08:00",
-     "text": "M&P: Anat. Kumishodzhaeva №311"
+     "text": "M&P: Anat. Kumishodzhaeva №315"
     }
    ],
    "name": "M 25-09 eng",
@@ -4578,15 +4578,6 @@
     },
     {
      "day": 3,
-     "end": "11:00",
-     "kind": "",
-     "location": "Room 205",
-     "shared_with": [],
-     "start": "09:00",
-     "text": "For Lan Kassenova №205"
-    },
-    {
-     "day": 3,
      "end": "14:00",
      "kind": "",
      "location": "Room 313",
@@ -4611,6 +4602,17 @@
      "shared_with": [],
      "start": "12:00",
      "text": "Microbiol. & Parasitol. Aitzhan №209"
+    },
+    {
+     "day": 5,
+     "end": "13:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [
+      "M spring 26-02 eng"
+     ],
+     "start": "11:00",
+     "text": "For Lan Kassenova №311"
     },
     {
      "day": 5,
@@ -4671,15 +4673,6 @@
      "text": "Mol. Biol. & Genet. Bio Tolenova №307"
     },
     {
-     "day": 2,
-     "end": "13:00",
-     "kind": "",
-     "location": "Room 205",
-     "shared_with": [],
-     "start": "11:00",
-     "text": "For Lan Kassenova №205"
-    },
-    {
      "day": 3,
      "end": "11:00",
      "kind": "",
@@ -4730,10 +4723,21 @@
      "day": 5,
      "end": "11:00",
      "kind": "",
-     "location": "Room 315",
+     "location": "Room 311",
      "shared_with": [],
      "start": "08:00",
-     "text": "Mol. Biol. & Genet. Chem Akanova №315"
+     "text": "Mol. Biol. & Genet. Chem Akanova №311"
+    },
+    {
+     "day": 5,
+     "end": "13:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [
+      "M spring 26-01 eng"
+     ],
+     "start": "11:00",
+     "text": "For Lan Kassenova №311"
     }
    ],
    "name": "M spring 26-02 eng",
@@ -4785,15 +4789,6 @@
      "text": "FM&P: Anat. Oralkhan №203"
     },
     {
-     "day": 2,
-     "end": "15:00",
-     "kind": "",
-     "location": "Room 205",
-     "shared_with": [],
-     "start": "13:00",
-     "text": "For Lan Kassenova №205"
-    },
-    {
      "day": 3,
      "end": "15:00",
      "kind": "",
@@ -4830,6 +4825,15 @@
      "shared_with": [],
      "start": "10:00",
      "text": "FM&P: Histo Yedilova №204"
+    },
+    {
+     "day": 5,
+     "end": "15:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "13:00",
+     "text": "For Lan Kassenova №311"
     }
    ],
    "name": "M spring 26-03 eng",
