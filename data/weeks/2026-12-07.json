@@ -5394,12 +5394,21 @@
     },
     {
      "day": 2,
-     "end": "17:00",
+     "end": "16:00",
      "kind": "seminar",
-     "location": "Room 209",
+     "location": "Room 310",
      "shared_with": [],
      "start": "14:00",
-     "text": "Anatomy sem Yermakhanbet №209"
+     "text": "Anatomy sem Yermakhanbet №310"
+    },
+    {
+     "day": 2,
+     "end": "17:00",
+     "kind": "seminar",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "16:00",
+     "text": "Anatomy sem Yermakhanbet №314"
     },
     {
      "day": 3,
@@ -5561,21 +5570,12 @@
     },
     {
      "day": 2,
-     "end": "12:00",
-     "kind": "seminar",
-     "location": "Room 201",
-     "shared_with": [],
-     "start": "11:00",
-     "text": "Anatomy sem Yermakhanbet №201"
-    },
-    {
-     "day": 2,
      "end": "14:00",
      "kind": "seminar",
-     "location": "Room 222",
+     "location": "Room 310",
      "shared_with": [],
-     "start": "12:00",
-     "text": "Anatomy sem Yermakhanbet №222"
+     "start": "11:00",
+     "text": "Anatomy sem Yermakhanbet №310"
     },
     {
      "day": 3,

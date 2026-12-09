@@ -3337,5 +3337,41 @@
   "week": "2026-12-07",
   "at": "2026-12-09T07:56:02+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "changed",
+  "text": "Wed 14:00-17:00 Anatomy sem Yermakhanbet №209  ->  14:00-16:00 Anatomy sem Yermakhanbet №310",
+  "week": "2026-12-07",
+  "at": "2026-12-09T09:59:50+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "added",
+  "text": "Wed 16:00-17:00 Anatomy sem Yermakhanbet №314",
+  "week": "2026-12-07",
+  "at": "2026-12-09T09:59:50+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "changed",
+  "text": "Wed 11:00-12:00 Anatomy sem Yermakhanbet №201  ->  11:00-14:00 Anatomy sem Yermakhanbet №310",
+  "week": "2026-12-07",
+  "at": "2026-12-09T09:59:50+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "removed",
+  "text": "Wed 12:00-14:00 Anatomy sem Yermakhanbet №222",
+  "week": "2026-12-07",
+  "at": "2026-12-09T09:59:50+00:00",
+  "why": "updated"
  }
 ]
