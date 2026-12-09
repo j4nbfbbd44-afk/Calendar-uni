@@ -1867,12 +1867,21 @@
     },
     {
      "day": 2,
-     "end": "13:00",
+     "end": "12:00",
      "kind": "",
      "location": "Room 204",
      "shared_with": [],
      "start": "09:00",
      "text": "M&P: Histo Yedilova №204"
+    },
+    {
+     "day": 2,
+     "end": "13:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "12:00",
+     "text": "M&P: Histo Yedilova №311"
     },
     {
      "day": 3,
@@ -1986,10 +1995,10 @@
      "day": 2,
      "end": "17:00",
      "kind": "",
-     "location": "Room 204",
+     "location": "Room 311",
      "shared_with": [],
      "start": "13:00",
-     "text": "M&P: Histo Yedilova №204"
+     "text": "M&P: Histo Yedilova №311"
     },
     {
      "day": 3,
@@ -2971,21 +2980,12 @@
     },
     {
      "day": 2,
-     "end": "11:00",
+     "end": "12:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
      "start": "10:00",
      "text": "D&H: Immun. Akimnyazova №205"
-    },
-    {
-     "day": 2,
-     "end": "12:00",
-     "kind": "",
-     "location": "Room 313",
-     "shared_with": [],
-     "start": "11:00",
-     "text": "D&H: Immun. Akimnyazova №313"
     },
     {
      "day": 2,
@@ -3095,10 +3095,10 @@
      "day": 2,
      "end": "14:00",
      "kind": "",
-     "location": "Room 311",
+     "location": "Room 205",
      "shared_with": [],
      "start": "12:00",
-     "text": "D&H: Immun. Akimnyazova №311"
+     "text": "D&H: Immun. Akimnyazova №205"
     },
     {
      "day": 2,
@@ -6046,7 +6046,7 @@
      "day": 2,
      "end": "14:00",
      "kind": "",
-     "location": "Room 201",
+     "location": "Room 204",
      "shared_with": [
       "26-02 каз",
       "26-03 каз",
@@ -6054,7 +6054,7 @@
       "26-05 каз"
      ],
      "start": "12:00",
-     "text": "М2С Био РК 2 №201"
+     "text": "М2С Био РК 2 №204"
     }
    ],
    "name": "26-01 каз",
@@ -6141,7 +6141,7 @@
      "day": 2,
      "end": "14:00",
      "kind": "",
-     "location": "Room 201",
+     "location": "Room 204",
      "shared_with": [
       "26-01 каз",
       "26-03 каз",
@@ -6149,7 +6149,7 @@
       "26-05 каз"
      ],
      "start": "12:00",
-     "text": "М2С Био РК 2 №201"
+     "text": "М2С Био РК 2 №204"
     },
     {
      "day": 3,
@@ -6225,7 +6225,7 @@
      "day": 2,
      "end": "14:00",
      "kind": "",
-     "location": "Room 201",
+     "location": "Room 204",
      "shared_with": [
       "26-01 каз",
       "26-02 каз",
@@ -6233,7 +6233,7 @@
       "26-05 каз"
      ],
      "start": "12:00",
-     "text": "М2С Био РК 2 №201"
+     "text": "М2С Био РК 2 №204"
     },
     {
      "day": 2,
@@ -6309,7 +6309,7 @@
      "day": 2,
      "end": "14:00",
      "kind": "",
-     "location": "Room 201",
+     "location": "Room 204",
      "shared_with": [
       "26-01 каз",
       "26-02 каз",
@@ -6317,7 +6317,7 @@
       "26-05 каз"
      ],
      "start": "12:00",
-     "text": "М2С Био РК 2 №201"
+     "text": "М2С Био РК 2 №204"
     },
     {
      "day": 2,
@@ -6402,7 +6402,7 @@
      "day": 2,
      "end": "14:00",
      "kind": "",
-     "location": "Room 201",
+     "location": "Room 204",
      "shared_with": [
       "26-01 каз",
       "26-02 каз",
@@ -6410,7 +6410,7 @@
       "26-04 каз"
      ],
      "start": "12:00",
-     "text": "М2С Био РК 2 №201"
+     "text": "М2С Био РК 2 №204"
     },
     {
      "day": 3,
