@@ -3229,5 +3229,14 @@
   "week": "2026-12-07",
   "at": "2026-12-09T01:28:34+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "changed",
+  "text": "Thu 13:00-16:00 D&H: Immun. Sarsenova №220  ->  13:00-15:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-12-07",
+  "at": "2026-12-09T05:43:15+00:00",
+  "why": "updated"
  }
 ]
