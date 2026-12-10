@@ -3373,5 +3373,41 @@
   "week": "2026-12-07",
   "at": "2026-12-09T09:59:50+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "removed",
+  "text": "Thu 12:00-15:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-12-07",
+  "at": "2026-12-10T01:48:51+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "added",
+  "text": "Thu 14:00-16:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-12-07",
+  "at": "2026-12-10T01:48:51+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Thu 15:00-17:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-12-07",
+  "at": "2026-12-10T01:48:51+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Thu 12:00-14:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-12-07",
+  "at": "2026-12-10T01:48:51+00:00",
+  "why": "updated"
  }
 ]
