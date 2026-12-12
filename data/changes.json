@@ -3427,5 +3427,14 @@
   "week": "2026-12-07",
   "at": "2026-12-10T10:12:46+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "changed",
+  "text": "Sat 10:00-14:00 M&P: Anat. Aitbayeva №310  ->  10:00-14:00 M&P: Anat. Aitbayeva №301",
+  "week": "2026-12-07",
+  "at": "2026-12-12T05:38:41+00:00",
+  "why": "updated"
  }
 ]
