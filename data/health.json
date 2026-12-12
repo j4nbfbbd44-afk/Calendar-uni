@@ -1,4 +1,6 @@
 {
- "digest": "",
- "problems": []
+ "digest": "a45163d42e28c0cae67dc7a7709aa817e9c864c4",
+ "problems": [
+  "Warning: [🔴14.12-20.12] Layout: unrecognised day label(s) [''] next to time column 3"
+ ]
 }
