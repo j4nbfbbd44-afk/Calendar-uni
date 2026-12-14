@@ -960,15 +960,6 @@
     },
     {
      "day": 3,
-     "end": "14:00",
-     "kind": "",
-     "location": "Room 211",
-     "shared_with": [],
-     "start": "12:00",
-     "text": "D&H: Biochem Yeszhanova №211"
-    },
-    {
-     "day": 3,
      "end": "17:00",
      "kind": "",
      "location": "Room 310",
@@ -1081,15 +1072,6 @@
     },
     {
      "day": 3,
-     "end": "12:00",
-     "kind": "",
-     "location": "Room 211",
-     "shared_with": [],
-     "start": "10:00",
-     "text": "D&H: Biochem Yeszhanova №211"
-    },
-    {
-     "day": 3,
      "end": "14:00",
      "kind": "",
      "location": "Room 310",
@@ -1159,15 +1141,6 @@
      "shared_with": [],
      "start": "11:00",
      "text": "D&H: Immun. Sarybayeva №202"
-    },
-    {
-     "day": 1,
-     "end": "10:00",
-     "kind": "",
-     "location": "Room 211",
-     "shared_with": [],
-     "start": "08:00",
-     "text": "D&H: Biochem Yeszhanova №211"
     },
     {
      "day": 1,
@@ -1320,15 +1293,6 @@
      "shared_with": [],
      "start": "08:00",
      "text": "D&H: Biochem Yeszhanova №209"
-    },
-    {
-     "day": 3,
-     "end": "10:00",
-     "kind": "",
-     "location": "Room 211",
-     "shared_with": [],
-     "start": "08:00",
-     "text": "D&H: Biochem Yeszhanova №211"
     },
     {
      "day": 3,
@@ -3430,21 +3394,12 @@
     },
     {
      "day": 2,
-     "end": "11:00",
+     "end": "12:00",
      "kind": "",
      "location": "Room 117",
      "shared_with": [],
      "start": "10:00",
      "text": "Лат. язык Еленова №117"
-    },
-    {
-     "day": 2,
-     "end": "12:00",
-     "kind": "",
-     "location": "Room 209",
-     "shared_with": [],
-     "start": "11:00",
-     "text": "Лат. язык Еленова №209"
     },
     {
      "day": 2,
@@ -3509,10 +3464,10 @@
      "day": 4,
      "end": "14:00",
      "kind": "",
-     "location": "Room 212",
+     "location": "Room 117",
      "shared_with": [],
      "start": "11:00",
-     "text": "Лат. язык Еленова №212"
+     "text": "Лат. язык Еленова №117"
     }
    ],
    "name": "Ф 26-01 каз қазан",
@@ -3569,10 +3524,10 @@
      "day": 2,
      "end": "14:00",
      "kind": "",
-     "location": "Room 315",
+     "location": "Room 117",
      "shared_with": [],
      "start": "12:00",
-     "text": "Лат. язык Еленова №315"
+     "text": "Лат. язык Еленова №117"
     },
     {
      "day": 3,
@@ -3610,10 +3565,10 @@
      "day": 4,
      "end": "11:00",
      "kind": "",
-     "location": "Room 212",
+     "location": "Room 117",
      "shared_with": [],
      "start": "08:00",
-     "text": "Лат. язык Еленова №212"
+     "text": "Лат. язык Еленова №117"
     }
    ],
    "name": "Ф 26-02 каз қазан",
@@ -3670,10 +3625,10 @@
      "day": 2,
      "end": "10:00",
      "kind": "",
-     "location": "Room 211",
+     "location": "Room 117",
      "shared_with": [],
      "start": "08:00",
-     "text": "Лат. язык Еленова №211"
+     "text": "Лат. язык Еленова №117"
     },
     {
      "day": 3,
@@ -3907,15 +3862,6 @@
    "events": [
     {
      "day": 0,
-     "end": "14:00",
-     "kind": "",
-     "location": "Мехмат 10Б-1",
-     "shared_with": [],
-     "start": "13:00",
-     "text": "Қазақ тілі Асенова А. Х. Мехмат 10Б-1 ауд"
-    },
-    {
-     "day": 0,
      "end": "18:30",
      "kind": "pe",
      "location": "sports complex",
@@ -3947,6 +3893,15 @@
      "shared_with": [],
      "start": "11:00",
      "text": "Anatomy sem Yermakhanbet №310"
+    },
+    {
+     "day": 2,
+     "end": "16:00",
+     "kind": "",
+     "location": "Room 202",
+     "shared_with": [],
+     "start": "15:00",
+     "text": "Қазақ тілі Асенова А. Х. № 202"
     },
     {
      "day": 3,
