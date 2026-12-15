@@ -3764,6 +3764,15 @@
      "shared_with": [],
      "start": "15:00",
      "text": "Қазақ тілі Толеева Н. №304"
+    },
+    {
+     "day": 5,
+     "end": "14:00",
+     "kind": "",
+     "location": "",
+     "shared_with": [],
+     "start": "12:00",
+     "text": "CC Anatomy"
     }
    ],
    "name": "M 26-01 eng october",
@@ -3851,6 +3860,15 @@
      "shared_with": [],
      "start": "15:00",
      "text": "Chemistry sem Akanova №315"
+    },
+    {
+     "day": 5,
+     "end": "14:00",
+     "kind": "",
+     "location": "",
+     "shared_with": [],
+     "start": "12:00",
+     "text": "CC Anatomy"
     }
    ],
    "name": "M 26-02 eng october",
@@ -3929,6 +3947,15 @@
      "shared_with": [],
      "start": "08:00",
      "text": "Chemistry sem Meirbekov №211"
+    },
+    {
+     "day": 5,
+     "end": "16:00",
+     "kind": "",
+     "location": "",
+     "shared_with": [],
+     "start": "14:00",
+     "text": "CC Anatomy"
     }
    ],
    "name": "M 26-03 eng october",
@@ -4010,11 +4037,20 @@
     },
     {
      "day": 5,
-     "end": "15:00",
+     "end": "14:00",
+     "kind": "",
+     "location": "",
+     "shared_with": [],
+     "start": "12:00",
+     "text": "CC Anatomy"
+    },
+    {
+     "day": 5,
+     "end": "19:00",
      "kind": "seminar",
      "location": "Room 106",
      "shared_with": [],
-     "start": "12:00",
+     "start": "16:00",
      "text": "Anatomy sem Abish №106"
     }
    ],
@@ -4103,6 +4139,15 @@
      "shared_with": [],
      "start": "11:00",
      "text": "Biology sem №314 Alibekova"
+    },
+    {
+     "day": 5,
+     "end": "16:00",
+     "kind": "",
+     "location": "",
+     "shared_with": [],
+     "start": "14:00",
+     "text": "CC Anatomy"
     }
    ],
    "name": "M 26-05 eng october",
@@ -4190,6 +4235,15 @@
      "shared_with": [],
      "start": "09:00",
      "text": "Anatomy sem Abish №106"
+    },
+    {
+     "day": 5,
+     "end": "14:00",
+     "kind": "",
+     "location": "",
+     "shared_with": [],
+     "start": "12:00",
+     "text": "CC Anatomy"
     }
    ],
    "name": "M 26-06 eng october",
@@ -4277,6 +4331,15 @@
      "shared_with": [],
      "start": "08:00",
      "text": "Biology sem №314 Alibekova"
+    },
+    {
+     "day": 5,
+     "end": "14:00",
+     "kind": "",
+     "location": "",
+     "shared_with": [],
+     "start": "12:00",
+     "text": "CC Anatomy"
     }
    ],
    "name": "M 26-07 eng october",

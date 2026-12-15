@@ -5641,5 +5641,77 @@
   "week": "2026-12-14",
   "at": "2026-12-15T05:52:42+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "added",
+  "text": "Sat 12:00-14:00 CC Anatomy",
+  "week": "2026-12-14",
+  "at": "2026-12-15T08:02:32+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "added",
+  "text": "Sat 12:00-14:00 CC Anatomy",
+  "week": "2026-12-14",
+  "at": "2026-12-15T08:02:32+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "added",
+  "text": "Sat 14:00-16:00 CC Anatomy",
+  "week": "2026-12-14",
+  "at": "2026-12-15T08:02:32+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "changed",
+  "text": "Sat 12:00-15:00 Anatomy sem Abish №106  ->  12:00-14:00 CC Anatomy",
+  "week": "2026-12-14",
+  "at": "2026-12-15T08:02:32+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "added",
+  "text": "Sat 16:00-19:00 Anatomy sem Abish №106",
+  "week": "2026-12-14",
+  "at": "2026-12-15T08:02:32+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "added",
+  "text": "Sat 14:00-16:00 CC Anatomy",
+  "week": "2026-12-14",
+  "at": "2026-12-15T08:02:32+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "added",
+  "text": "Sat 12:00-14:00 CC Anatomy",
+  "week": "2026-12-14",
+  "at": "2026-12-15T08:02:32+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "added",
+  "text": "Sat 12:00-14:00 CC Anatomy",
+  "week": "2026-12-14",
+  "at": "2026-12-15T08:02:32+00:00",
+  "why": "updated"
  }
 ]
