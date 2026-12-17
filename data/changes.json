@@ -5722,5 +5722,23 @@
   "week": "2026-12-14",
   "at": "2026-12-16T07:01:58+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "changed",
+  "text": "Thu 08:00-11:00 Biology №202 sem Kamalova  ->  08:00-11:00 Biology №211 sem Kamalova",
+  "week": "2026-12-14",
+  "at": "2026-12-17T02:52:07+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "changed",
+  "text": "Thu 11:00-14:00 Biology №202 sem Kamalova  ->  11:00-14:00 Biology №211 sem Kamalova",
+  "week": "2026-12-14",
+  "at": "2026-12-17T02:52:07+00:00",
+  "why": "updated"
  }
 ]

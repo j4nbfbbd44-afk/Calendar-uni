@@ -3742,10 +3742,10 @@
      "day": 3,
      "end": "11:00",
      "kind": "seminar",
-     "location": "Room 202",
+     "location": "Room 211",
      "shared_with": [],
      "start": "08:00",
-     "text": "Biology №202 sem Kamalova"
+     "text": "Biology №211 sem Kamalova"
     },
     {
      "day": 4,
@@ -3934,10 +3934,10 @@
      "day": 3,
      "end": "14:00",
      "kind": "seminar",
-     "location": "Room 202",
+     "location": "Room 211",
      "shared_with": [],
      "start": "11:00",
-     "text": "Biology №202 sem Kamalova"
+     "text": "Biology №211 sem Kamalova"
     },
     {
      "day": 5,
