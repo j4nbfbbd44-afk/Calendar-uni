@@ -3423,24 +3423,24 @@
      "day": 3,
      "end": "10:00",
      "kind": "lecture",
-     "location": "Room 212",
+     "location": "Room 211",
      "shared_with": [
       "Ф 26-02 каз қазан",
       "Ф 26-03 каз қазан"
      ],
      "start": "09:00",
-     "text": "Ғылыми зерттеу әдістері №212 Жактаева лек"
+     "text": "Ғылыми зерттеу әдістері №211 Жактаева лек"
     },
     {
      "day": 3,
      "end": "13:00",
      "kind": "seminar",
-     "location": "Room 212",
+     "location": "Room 211",
      "shared_with": [
       "Ф 26-02 каз қазан"
      ],
      "start": "10:00",
-     "text": "ҒЗӘ №212 Жактаева сем"
+     "text": "ҒЗӘ №211 Жактаева сем"
     },
     {
      "day": 3,
@@ -3533,24 +3533,24 @@
      "day": 3,
      "end": "10:00",
      "kind": "lecture",
-     "location": "Room 212",
+     "location": "Room 211",
      "shared_with": [
       "Ф 26-01 каз қазан",
       "Ф 26-03 каз қазан"
      ],
      "start": "09:00",
-     "text": "Ғылыми зерттеу әдістері №212 Жактаева лек"
+     "text": "Ғылыми зерттеу әдістері №211 Жактаева лек"
     },
     {
      "day": 3,
      "end": "13:00",
      "kind": "seminar",
-     "location": "Room 212",
+     "location": "Room 211",
      "shared_with": [
       "Ф 26-01 каз қазан"
      ],
      "start": "10:00",
-     "text": "ҒЗӘ №212 Жактаева сем"
+     "text": "ҒЗӘ №211 Жактаева сем"
     },
     {
      "day": 3,
@@ -3634,13 +3634,13 @@
      "day": 3,
      "end": "10:00",
      "kind": "lecture",
-     "location": "Room 212",
+     "location": "Room 211",
      "shared_with": [
       "Ф 26-01 каз қазан",
       "Ф 26-02 каз қазан"
      ],
      "start": "09:00",
-     "text": "Ғылыми зерттеу әдістері №212 Жактаева лек"
+     "text": "Ғылыми зерттеу әдістері №211 Жактаева лек"
     },
     {
      "day": 3,
@@ -3740,12 +3740,21 @@
     },
     {
      "day": 3,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "seminar",
      "location": "Room 211",
      "shared_with": [],
      "start": "08:00",
      "text": "Biology №211 sem Kamalova"
+    },
+    {
+     "day": 3,
+     "end": "11:00",
+     "kind": "seminar",
+     "location": "Room 212",
+     "shared_with": [],
+     "start": "09:00",
+     "text": "Biology №212 sem Kamalova"
     },
     {
      "day": 4,
@@ -3934,10 +3943,10 @@
      "day": 3,
      "end": "14:00",
      "kind": "seminar",
-     "location": "Room 211",
+     "location": "Room 212",
      "shared_with": [],
      "start": "11:00",
-     "text": "Biology №211 sem Kamalova"
+     "text": "Biology №212 sem Kamalova"
     },
     {
      "day": 5,
