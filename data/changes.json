@@ -5839,5 +5839,23 @@
   "week": "2026-12-14",
   "at": "2026-12-18T02:52:51+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "removed",
+  "text": "Fri 09:00-11:00 D&H: Biochem Aitzhan №211",
+  "week": "2026-12-14",
+  "at": "2026-12-18T04:53:35+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "added",
+  "text": "Fri 08:00-11:00 D&H: Biochem Aitzhan №211",
+  "week": "2026-12-14",
+  "at": "2026-12-18T04:53:35+00:00",
+  "why": "updated"
  }
 ]
