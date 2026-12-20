@@ -1,7 +1,6 @@
 {
- "digest": "bebb0efd633b1a3a9e3b0c012740913d240da99e",
+ "digest": "46c73d735affef205f11977811a6719054948a9e",
  "problems": [
-  "Warning: [🔴14.12-20.12] Layout: unrecognised day label(s) [''] next to time column 3",
-  "Warning: [🔴14.12-20.12] M 26-04 eng october: no room found in 'CC Anatomy'"
+  "Warning: [🔴21.12-27.12] Layout: unrecognised day label(s) [''] next to time column 3"
  ]
 }

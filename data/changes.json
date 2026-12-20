@@ -5884,5 +5884,1904 @@
   "week": "2026-12-14",
   "at": "2026-12-18T07:05:47+00:00",
   "why": "updated"
+ },
+ {
+  "group": "den-25-02-eng",
+  "name": "den 25-02 eng",
+  "kind": "changed",
+  "text": "Sat 11:00-13:00 D&H 2: Biochem Pinskiy №209  ->  11:00-16:00 D&H 2: Biochem Pinskiy №104",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "den-25-02-eng",
+  "name": "den 25-02 eng",
+  "kind": "removed",
+  "text": "Mon 11:00-14:00 D&H 2: Biochem Pinskiy №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "changed",
+  "text": "Wed 13:00-14:00 Анатомия Ибышева Н. №220  ->  13:00-17:00 Анатомия Ибышева Н. №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "changed",
+  "text": "Thu 09:00-10:00 Ғылыми зерттеу әдістері №211 Жактаева лек  ->  09:00-10:00 Ғылыми зерттеу әдістері №212 Жактаева лек",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "changed",
+  "text": "Thu 10:00-13:00 ҒЗӘ №211 Жактаева сем  ->  10:00-13:00 ҒЗӘ №212 Жактаева сем",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "changed",
+  "text": "Fri 11:00-14:00 Лат. язык Еленова №117  ->  11:00-14:00 Лат. язык Еленова №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "removed",
+  "text": "Tue 13:00-17:00 Анатомия Ибышева Н. №307",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "removed",
+  "text": "Wed 14:00-17:00 Анатомия Ибышева Н. №321",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-01-kaz-qazan",
+  "name": "Ф 26-01 каз қазан",
+  "kind": "added",
+  "text": "Sat 09:00-13:00 Анатомия Ибышева Н. №209",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-01-mag-qazan",
+  "name": "Ф 26-01 маг қазан",
+  "kind": "removed",
+  "text": "Wed 15:00-18:00 Фармаконадзор Сейталиева №308",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-01-mag-qazan",
+  "name": "Ф 26-01 маг қазан",
+  "kind": "removed",
+  "text": "Sat 14:00-17:00 Фармаконадзор Сейталиева №308",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "changed",
+  "text": "Thu 09:00-10:00 Ғылыми зерттеу әдістері №211 Жактаева лек  ->  09:00-10:00 Ғылыми зерттеу әдістері №212 Жактаева лек",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "changed",
+  "text": "Thu 10:00-13:00 ҒЗӘ №211 Жактаева сем  ->  10:00-13:00 ҒЗӘ №212 Жактаева сем",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "changed",
+  "text": "Thu 14:00-18:00 Анатомия Ибышева Н. №313  ->  14:00-18:00 Анатомия Ибышева Н. №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-02-kaz-qazan",
+  "name": "Ф 26-02 каз қазан",
+  "kind": "changed",
+  "text": "Fri 08:00-11:00 Лат. язык Еленова №117  ->  08:00-11:00 Лат. язык Еленова №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-03-kaz-qazan",
+  "name": "Ф 26-03 каз қазан",
+  "kind": "changed",
+  "text": "Mon 11:00-14:00 Лат. язык Еленова №307  ->  11:00-14:00 Лат. язык Еленова №116",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "f-26-03-kaz-qazan",
+  "name": "Ф 26-03 каз қазан",
+  "kind": "changed",
+  "text": "Thu 09:00-10:00 Ғылыми зерттеу әдістері №211 Жактаева лек  ->  09:00-10:00 Ғылыми зерттеу әдістері №212 Жактаева лек",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-eng",
+  "name": "M 25-01 eng",
+  "kind": "changed",
+  "text": "Tue 08:00-10:00 D&H: Immun. Shayakhmetova №222  ->  08:00-10:00 D&H: Immun. Shayakhmetova СС3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-eng",
+  "name": "M 25-01 eng",
+  "kind": "changed",
+  "text": "Fri 09:00-13:00 M&P: Histo Yedilova №209  ->  09:00-13:00 M&P: Histo Yedilova №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-eng",
+  "name": "M 25-01 eng",
+  "kind": "removed",
+  "text": "Wed 10:00-13:00 D&H: Immun. Shayakhmetova №222",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-kaz",
+  "name": "M 25-01 каз",
+  "kind": "removed",
+  "text": "Tue 09:00-12:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-kaz",
+  "name": "M 25-01 каз",
+  "kind": "removed",
+  "text": "Sat 09:00-11:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-kaz",
+  "name": "M 25-01 каз",
+  "kind": "added",
+  "text": "Mon 11:00-13:00 МЗиЗ иммун РК 3 Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-rus",
+  "name": "M 25-01 рус",
+  "kind": "changed",
+  "text": "Wed 10:00-14:00 МиФ гисто Юй №202  ->  10:00-14:00 МиФ гисто Юй №222",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-rus",
+  "name": "M 25-01 рус",
+  "kind": "removed",
+  "text": "Tue 15:00-18:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-rus",
+  "name": "M 25-01 рус",
+  "kind": "removed",
+  "text": "Sat 11:00-13:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-rus",
+  "name": "M 25-01 рус",
+  "kind": "added",
+  "text": "Mon 11:00-13:00 МЗиЗ иммун РК 3 Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-02-eng",
+  "name": "M 25-02 eng",
+  "kind": "removed",
+  "text": "Thu 09:00-12:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-02-eng",
+  "name": "M 25-02 eng",
+  "kind": "added",
+  "text": "Thu 12:00-16:00 M&P: Anat. Kassenova №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-02-kaz",
+  "name": "M 25-02 каз",
+  "kind": "removed",
+  "text": "Mon 09:00-12:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-02-kaz",
+  "name": "M 25-02 каз",
+  "kind": "removed",
+  "text": "Tue 09:00-13:00 МиФ анат Ибышева №307",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-02-kaz",
+  "name": "M 25-02 каз",
+  "kind": "removed",
+  "text": "Sat 14:00-16:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-02-kaz",
+  "name": "M 25-02 каз",
+  "kind": "added",
+  "text": "Mon 13:00-17:00 МиФ анат Ибышева №307",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-02-kaz",
+  "name": "M 25-02 каз",
+  "kind": "added",
+  "text": "Tue 11:00-13:00 МЗиЗ иммун РК 3 Кульниязова №222",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-03-eng",
+  "name": "M 25-03 eng",
+  "kind": "removed",
+  "text": "Mon 09:00-12:00 D&H: Immun. Shayakhmetova №222",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-03-eng",
+  "name": "M 25-03 eng",
+  "kind": "removed",
+  "text": "Tue 10:00-12:00 D&H: Immun. Shayakhmetova №222",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-03-eng",
+  "name": "M 25-03 eng",
+  "kind": "removed",
+  "text": "Sat 09:00-12:00 M&P: Anat. Oralkhan №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-03-eng",
+  "name": "M 25-03 eng",
+  "kind": "removed",
+  "text": "Sat 12:00-13:00 M&P: Anat. Oralkhan №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-03-eng",
+  "name": "M 25-03 eng",
+  "kind": "added",
+  "text": "Tue 08:00-10:00 D&H: Immun. Shayakhmetova СС3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-03-eng",
+  "name": "M 25-03 eng",
+  "kind": "added",
+  "text": "Thu 09:00-13:00 M&P: Anat. Oralkhan №307",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-03-kaz",
+  "name": "M 25-03 каз",
+  "kind": "removed",
+  "text": "Mon 13:00-16:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-03-kaz",
+  "name": "M 25-03 каз",
+  "kind": "removed",
+  "text": "Tue 12:00-14:00 МЗиЗ иммун Кульниязова №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-03-kaz",
+  "name": "M 25-03 каз",
+  "kind": "added",
+  "text": "Tue 11:00-13:00 МЗиЗ иммун РК 3 Кульниязова №222",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-04-eng",
+  "name": "M 25-04 eng",
+  "kind": "removed",
+  "text": "Tue 13:00-15:00 D&H: Immun. Sarybayeva №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-04-eng",
+  "name": "M 25-04 eng",
+  "kind": "removed",
+  "text": "Thu 08:00-11:00 D&H: Immun. Sarybayeva №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-04-eng",
+  "name": "M 25-04 eng",
+  "kind": "added",
+  "text": "Mon 14:00-16:00 D&H: Immun. Sarybayeva СС3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "removed",
+  "text": "Mon 09:00-11:00 D&H: Immun. Sarybayeva №202",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "removed",
+  "text": "Tue 09:00-13:00 M&P: Histo Yedilova №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "removed",
+  "text": "Tue 17:00-19:00 CC 3 Biochem Yeszhanova №204",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "removed",
+  "text": "Thu 14:00-17:00 D&H: Immun. Sarybayeva №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "added",
+  "text": "Mon 18:00-20:00 D&H: Immun. Sarybayeva СС3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "added",
+  "text": "Thu 08:00-12:00 M&P: Histo Yedilova №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "added",
+  "text": "Thu 12:00-14:00 D&H: Biochem Yeszhanova №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-06-eng",
+  "name": "M 25-06 eng",
+  "kind": "removed",
+  "text": "Tue 17:00-19:00 CC 3 Biochem Yeszhanova №204",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-06-eng",
+  "name": "M 25-06 eng",
+  "kind": "removed",
+  "text": "Wed 08:00-11:00 D&H: Immun. Sarybayeva №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-06-eng",
+  "name": "M 25-06 eng",
+  "kind": "removed",
+  "text": "Thu 12:00-14:00 D&H: Immun. Sarybayeva №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-06-eng",
+  "name": "M 25-06 eng",
+  "kind": "added",
+  "text": "Mon 18:00-20:00 D&H: Immun. Sarybayeva СС3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-06-eng",
+  "name": "M 25-06 eng",
+  "kind": "added",
+  "text": "Thu 10:00-12:00 D&H: Biochem Yeszhanova №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "changed",
+  "text": "Tue 11:00-13:00 M&P: Anat. Kumishodzhaeva №316  ->  11:00-15:00 M&P: Anat. Kumishodzhaeva №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "removed",
+  "text": "Mon 11:00-13:00 D&H: Immun. Sarybayeva №202",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "removed",
+  "text": "Tue 13:00-15:00 M&P: Anat. Kumishodzhaeva №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "removed",
+  "text": "Tue 17:00-19:00 CC 3 Biochem Yeszhanova №204",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "removed",
+  "text": "Fri 08:00-11:00 D&H: Immun. Sarybayeva №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "removed",
+  "text": "Sat 12:00-16:00 M&P: Histo Yespolayeva №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "added",
+  "text": "Mon 14:00-16:00 D&H: Immun. Sarybayeva СС3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "added",
+  "text": "Mon 16:00-18:00 M&P: Histo Yespolayeva №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "added",
+  "text": "Tue 08:00-10:00 D&H: Biochem Yeszhanova №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "added",
+  "text": "Wed 15:00-17:00 M&P: Histo Yespolayeva №222",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-08-eng",
+  "name": "M 25-08 eng",
+  "kind": "removed",
+  "text": "Tue 09:00-12:00 D&H: Immun. Sarybayeva №202",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-08-eng",
+  "name": "M 25-08 eng",
+  "kind": "removed",
+  "text": "Tue 17:00-19:00 CC 3 Biochem Yeszhanova №204",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-08-eng",
+  "name": "M 25-08 eng",
+  "kind": "removed",
+  "text": "Fri 11:00-13:00 D&H: Immun. Sarybayeva №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-08-eng",
+  "name": "M 25-08 eng",
+  "kind": "removed",
+  "text": "Sat 08:00-12:00 M&P: Histo Yespolayeva №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-08-eng",
+  "name": "M 25-08 eng",
+  "kind": "added",
+  "text": "Mon 16:00-18:00 D&H: Immun. Sarybayeva СС3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-08-eng",
+  "name": "M 25-08 eng",
+  "kind": "added",
+  "text": "Tue 13:00-17:00 M&P: Histo Yespolayeva №209",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-08-eng",
+  "name": "M 25-08 eng",
+  "kind": "added",
+  "text": "Thu 08:00-09:00 D&H: Biochem Yeszhanova №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-08-eng",
+  "name": "M 25-08 eng",
+  "kind": "added",
+  "text": "Thu 09:00-10:00 D&H: Biochem Yeszhanova №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "removed",
+  "text": "Mon 14:00-16:00 D&H: Immun. Sarybayeva №202",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "removed",
+  "text": "Tue 13:00-17:00 M&P: Histo Yedilova №209",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "removed",
+  "text": "Wed 11:00-14:00 D&H: Immun. Sarybayeva №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "removed",
+  "text": "Sat 12:00-16:00 M&P: Anat. Kumishodzhaeva №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "added",
+  "text": "Mon 16:00-18:00 D&H: Immun. Sarybayeva СС3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "added",
+  "text": "Thu 12:00-16:00 M&P: Histo Yedilova №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "added",
+  "text": "Sat 08:00-12:00 M&P: Anat. Kumishodzhaeva №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-10-eng",
+  "name": "M 25-10 eng",
+  "kind": "removed",
+  "text": "Mon 14:00-17:00 D&H: Immun. Akimnyazova №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-10-eng",
+  "name": "M 25-10 eng",
+  "kind": "removed",
+  "text": "Thu 08:00-10:00 D&H: Biochem Kashaganova №313",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-10-eng",
+  "name": "M 25-10 eng",
+  "kind": "removed",
+  "text": "Thu 10:00-12:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-10-eng",
+  "name": "M 25-10 eng",
+  "kind": "removed",
+  "text": "Thu 18:00-20:00 M&P: Histo Yespolayeva №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-10-eng",
+  "name": "M 25-10 eng",
+  "kind": "added",
+  "text": "Mon 08:00-10:00 D&H: Immun. CC 3 Akimnyazova №201",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-10-eng",
+  "name": "M 25-10 eng",
+  "kind": "added",
+  "text": "Tue 11:00-13:00 M&P: Histo Yespolayeva №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-10-eng",
+  "name": "M 25-10 eng",
+  "kind": "added",
+  "text": "Fri 10:00-12:00 D&H: Biochem Kashaganova №313",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "removed",
+  "text": "Mon 12:00-14:00 D&H: Immun. Akimnyazova №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "removed",
+  "text": "Tue 08:00-10:00 M&P: Histo CC №201 Qudaibergenova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "removed",
+  "text": "Thu 12:00-15:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "added",
+  "text": "Mon 11:00-13:00 D&H: Immun. CC 3 Akimnyazova №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "changed",
+  "text": "Sat 12:00-16:00 M&P: Anat. Sharipova №315  ->  12:00-16:00 M&P: Anat. Sharipova №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Tue 08:00-10:00 M&P: Histo CC №201 Qudaibergenova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Wed 08:00-11:00 D&H: Immun. Akimnyazova №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Thu 15:00-17:00 D&H: Immun. Akimnyazova №316",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Mon 11:00-13:00 D&H: Immun. CC 3 Akimnyazova №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-13-eng",
+  "name": "M 25-13 eng",
+  "kind": "removed",
+  "text": "Mon 10:00-12:00 D&H: Immun. Akimnyazova №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-13-eng",
+  "name": "M 25-13 eng",
+  "kind": "removed",
+  "text": "Mon 17:00-19:00 Biochem CC 3 №211 Akanova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-13-eng",
+  "name": "M 25-13 eng",
+  "kind": "removed",
+  "text": "Tue 08:00-10:00 M&P: Histo CC №201 Qudaibergenova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-13-eng",
+  "name": "M 25-13 eng",
+  "kind": "removed",
+  "text": "Wed 12:00-15:00 D&H: Immun. Akimnyazova №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-13-eng",
+  "name": "M 25-13 eng",
+  "kind": "removed",
+  "text": "Wed 16:00-18:00 D&H: Biochem Akanova №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-13-eng",
+  "name": "M 25-13 eng",
+  "kind": "added",
+  "text": "Mon 08:00-10:00 D&H: Immun. CC 3 Akimnyazova №201",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "changed",
+  "text": "Thu 08:00-12:00 M&P: Anat. Eshim №311  ->  08:00-12:00 M&P: Anat. Eshim №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "removed",
+  "text": "Mon 17:00-19:00 Biochem CC 3 №211 Akanova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "removed",
+  "text": "Tue 12:00-15:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "removed",
+  "text": "Tue 15:00-17:00 D&H: Biochem Akanova №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "removed",
+  "text": "Tue 17:00-19:00 M&P: Histo CC №201 Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-15-eng",
+  "name": "M 25-15 eng",
+  "kind": "changed",
+  "text": "Tue 12:00-16:00 M&P: Anat. Baidaulet №202  ->  12:00-16:00 M&P: Anat. Baidaulet №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-15-eng",
+  "name": "M 25-15 eng",
+  "kind": "removed",
+  "text": "Tue 17:00-19:00 M&P: Histo CC №201 Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-15-eng",
+  "name": "M 25-15 eng",
+  "kind": "removed",
+  "text": "Fri 10:00-15:00 D&H: Immun. Akimnyazova №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-15-eng",
+  "name": "M 25-15 eng",
+  "kind": "removed",
+  "text": "Sat 13:00-15:00 D&H: Biochem Kashaganova №313",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-15-eng",
+  "name": "M 25-15 eng",
+  "kind": "added",
+  "text": "Mon 08:00-10:00 D&H: Immun. CC 3 Akimnyazova №201",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-15-eng",
+  "name": "M 25-15 eng",
+  "kind": "added",
+  "text": "Fri 12:00-14:00 D&H: Biochem Kashaganova №313",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Wed 14:00-17:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Thu 13:00-15:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Thu 15:00-16:00 D&H: Biochem Aitzhan №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Thu 17:00-19:00 CC 3 Biochem Aitzhan №204",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "added",
+  "text": "Fri 08:00-13:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "removed",
+  "text": "Tue 15:00-17:00 M&P: Histo Kamalova №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "removed",
+  "text": "Tue 17:00-19:00 M&P: Histo CC №201 Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "removed",
+  "text": "Wed 10:00-13:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "removed",
+  "text": "Thu 17:00-19:00 CC 3 Biochem Aitzhan №204",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "removed",
+  "text": "Fri 08:00-11:00 D&H: Biochem Aitzhan №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "added",
+  "text": "Tue 09:00-13:00 M&P: Histo Kamalova №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "added",
+  "text": "Wed 08:00-13:00 D&H: Biochem Aitzhan №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "removed",
+  "text": "Thu 10:00-13:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "removed",
+  "text": "Thu 13:00-16:00 D&H: Immun. Sarsenova №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "removed",
+  "text": "Thu 17:00-19:00 CC 3 Biochem Aitzhan №204",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "added",
+  "text": "Thu 08:00-13:00 D&H: Biochem Aitzhan №209",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "changed",
+  "text": "Mon 12:00-15:00 Anatomy sem Yermakhanbet №311  ->  12:00-13:00 CC Anatomy №303",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "removed",
+  "text": "Mon 09:00-12:00 Biology №212 sem Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "removed",
+  "text": "Wed 14:00-16:00 Anatomy sem Yermakhanbet №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "removed",
+  "text": "Wed 16:00-17:00 Anatomy sem Yermakhanbet №314",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "removed",
+  "text": "Thu 08:00-09:00 Biology №211 sem Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "removed",
+  "text": "Thu 09:00-11:00 Biology №212 sem Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "removed",
+  "text": "Fri 12:00-15:00 Chemistry sem Akanova №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "removed",
+  "text": "Fri 15:00-16:00 Қазақ тілі Толеева Н. №304",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "removed",
+  "text": "Sat 12:00-14:00 CC Anatomy",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "added",
+  "text": "Mon 08:00-11:00 Biology №212 sem Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-01-eng-october",
+  "name": "M 26-01 eng october",
+  "kind": "added",
+  "text": "Mon 14:00-15:00 Anatomy sem Yermakhanbet №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "changed",
+  "text": "Mon 12:00-15:00 Biology №212 sem Kamalova  ->  12:00-13:00 CC Anatomy №303",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "removed",
+  "text": "Mon 09:00-12:00 Anatomy sem Yermakhanbet №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "removed",
+  "text": "Tue 09:00-12:00 Anatomy sem Yermakhanbet №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "removed",
+  "text": "Wed 14:00-16:00 Chemistry sem Akanova №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "removed",
+  "text": "Fri 11:00-12:00 Қазақ тілі Толеева Н. №304",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "removed",
+  "text": "Fri 12:00-15:00 Biology №106 sem Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "removed",
+  "text": "Fri 15:00-18:00 Chemistry sem Akanova №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "removed",
+  "text": "Sat 12:00-14:00 CC Anatomy",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "added",
+  "text": "Mon 10:00-11:00 Anatomy sem Yermakhanbet №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "added",
+  "text": "Tue 11:00-13:00 Chemistry sem Akanova №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "removed",
+  "text": "Tue 12:00-15:00 Biology №309 sem Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "removed",
+  "text": "Wed 11:00-14:00 Anatomy sem Yermakhanbet №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "removed",
+  "text": "Thu 08:00-11:00 Anatomy sem Yermakhanbet №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "removed",
+  "text": "Thu 11:00-14:00 Biology №212 sem Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "removed",
+  "text": "Sat 08:00-13:00 Chemistry sem Meirbekov №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "removed",
+  "text": "Sat 14:00-16:00 CC Anatomy",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "added",
+  "text": "Mon 11:00-12:00 Anatomy sem Yermakhanbet №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "added",
+  "text": "Mon 12:00-13:00 CC Anatomy №304",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "added",
+  "text": "Mon 13:00-15:00 Chemistry sem Meirbekov №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "added",
+  "text": "Tue 13:00-16:00 Biology №309 sem Kamalova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "removed",
+  "text": "Tue 15:00-18:00 Biology sem №311 Alibekova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "removed",
+  "text": "Wed 15:00-18:00 Anatomy sem Abish №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "removed",
+  "text": "Fri 11:00-14:00 Chemistry sem Kashaganova №313",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "removed",
+  "text": "Sat 12:00-14:00 CC Anatomy",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "removed",
+  "text": "Sat 16:00-19:00 Anatomy sem Abish №106",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "added",
+  "text": "Mon 12:00-13:00 CC Anatomy №304",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-04-eng-october",
+  "name": "M 26-04 eng october",
+  "kind": "added",
+  "text": "Mon 14:00-15:00 Anatomy sem Abish №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "removed",
+  "text": "Tue 15:00-18:00 Anatomy sem Abish №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "removed",
+  "text": "Thu 10:00-12:00 Chemistry sem Kashaganova №313",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "removed",
+  "text": "Fri 12:00-15:00 Biology sem №314 Alibekova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "removed",
+  "text": "Fri 15:00-18:00 Anatomy sem Abish №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "removed",
+  "text": "Sat 08:00-11:00 Chemistry sem Kashaganova №313",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "removed",
+  "text": "Sat 11:00-14:00 Biology sem №314 Alibekova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "removed",
+  "text": "Sat 14:00-16:00 CC Anatomy",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "added",
+  "text": "Mon 10:00-12:00 Chemistry sem Meirbekov №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "added",
+  "text": "Mon 12:00-13:00 Anatomy sem Abish №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "added",
+  "text": "Mon 13:00-14:00 CC Anatomy №303",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "added",
+  "text": "Tue 08:00-11:00 Biology sem №307 Alibekova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "removed",
+  "text": "Tue 16:00-19:00 Chemistry sem Meirbekov №316",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "removed",
+  "text": "Thu 11:00-12:00 Қазақ тілі Ақжігітова А №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "removed",
+  "text": "Thu 15:00-18:00 Anatomy sem Abish №314",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "removed",
+  "text": "Fri 15:00-18:00 Biology sem №220 Alibekova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "removed",
+  "text": "Sat 09:00-12:00 Anatomy sem Abish №106",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "removed",
+  "text": "Sat 12:00-14:00 CC Anatomy",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "added",
+  "text": "Mon 11:00-12:00 Anatomy sem Abish №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "added",
+  "text": "Mon 13:00-14:00 CC Anatomy №303",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "removed",
+  "text": "Tue 15:00-18:00 Anatomy sem Eshim №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "removed",
+  "text": "Wed 16:00-19:00 Chemistry sem Meirbekov №309",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "removed",
+  "text": "Thu 15:00-16:00 Қазақ тілі Көшербай Ж. Б №209 ауд",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "removed",
+  "text": "Thu 16:00-18:00 Chemistry sem Meirbekov №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "removed",
+  "text": "Fri 09:00-12:00 Biology sem №314 Alibekova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "removed",
+  "text": "Fri 12:00-15:00 Anatomy sem Kassenova №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "removed",
+  "text": "Sat 08:00-11:00 Biology sem №314 Alibekova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "removed",
+  "text": "Sat 12:00-14:00 CC Anatomy",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "added",
+  "text": "Mon 13:00-14:00 CC Anatomy №304",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "added",
+  "text": "Tue 09:00-10:00 Anatomy sem Kassenova №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "added",
+  "text": "Tue 10:00-12:00 Chemistry sem Meirbekov №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-26-07-eng-october",
+  "name": "M 26-07 eng october",
+  "kind": "added",
+  "text": "Tue 12:00-15:00 Biology sem №307 Alibekova",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-02-kaz",
+  "name": "стом 25-02 каз",
+  "kind": "changed",
+  "text": "Thu 13:00-15:00 МЗиЗ 2: Иммун. Суюнбай №212  ->  13:00-15:00 МЗиЗ 2: Иммун. Суюнбай №209",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-02-kaz",
+  "name": "стом 25-02 каз",
+  "kind": "removed",
+  "text": "Mon 09:00-11:00 МЗиЗ 2: Иммун. Суюнбай №307",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-02-kaz",
+  "name": "стом 25-02 каз",
+  "kind": "added",
+  "text": "Wed 14:00-16:00 МЗиЗ 2: Иммун. Суюнбай №112",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-02-rus",
+  "name": "стом 25-02 рус",
+  "kind": "changed",
+  "text": "Mon 14:00-17:00 МЗиЗ 2: Биохимия Еcжанова №211  ->  14:00-17:00 МЗиЗ 2: Биохимия Еcжанова №104",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-03-kaz",
+  "name": "стом 25-03 каз",
+  "kind": "removed",
+  "text": "Sat 11:00-13:00 МЗиЗ 2: Биохимия Кашаганова №313",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-03-kaz",
+  "name": "стом 25-03 каз",
+  "kind": "added",
+  "text": "Fri 14:00-16:00 МЗиЗ 2: Биохимия Кашаганова №313",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-04-kaz",
+  "name": "стом 25-04 каз",
+  "kind": "changed",
+  "text": "Thu 08:00-11:00 МЗиЗ 2: Биохимия Аканова №205  ->  08:00-11:00 МЗиЗ 2: Биохимия Аканова №104",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-04-kaz",
+  "name": "стом 25-04 каз",
+  "kind": "changed",
+  "text": "Fri 14:00-16:00 МЗиЗ 2: Иммун. Суюнбай №211  ->  14:00-16:00 МЗиЗ 2: Иммун. Суюнбай №321",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-04-kaz",
+  "name": "стом 25-04 каз",
+  "kind": "removed",
+  "text": "Tue 17:00-19:00 МЗиЗ 2: Биохимия Аканова №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "stom-25-04-kaz",
+  "name": "стом 25-04 каз",
+  "kind": "added",
+  "text": "Tue 15:00-17:00 МЗиЗ 2: Биохимия Аканова №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T10:40:09+00:00",
+  "why": "new week vs 2026-12-14"
  }
 ]
