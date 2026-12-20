@@ -77,7 +77,7 @@
      "kind": "",
      "location": "Room 315",
      "shared_with": [],
-     "start": "08:00",
+     "start": "10:00",
      "text": "МиФ анат Мукашева №315"
     },
     {
@@ -125,7 +125,7 @@
    "events": [
     {
      "day": 0,
-     "end": "17:00",
+     "end": "15:00",
      "kind": "",
      "location": "Room 307",
      "shared_with": [],
@@ -251,7 +251,7 @@
      "kind": "",
      "location": "Room 221",
      "shared_with": [],
-     "start": "08:00",
+     "start": "10:00",
      "text": "МиФ анат Мукашева №221"
     },
     {
@@ -392,7 +392,7 @@
     },
     {
      "day": 4,
-     "end": "17:00",
+     "end": "15:00",
      "kind": "",
      "location": "Room 307",
      "shared_with": [],
@@ -429,11 +429,11 @@
     },
     {
      "day": 0,
-     "end": "13:00",
+     "end": "12:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
-     "start": "09:00",
+     "start": "10:00",
      "text": "M&P: Anat. Kassenova №205"
     },
     {
@@ -537,11 +537,11 @@
     },
     {
      "day": 0,
-     "end": "17:00",
+     "end": "16:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
-     "start": "13:00",
+     "start": "14:00",
      "text": "M&P: Anat. Kassenova №205"
     },
     {
@@ -599,15 +599,6 @@
     },
     {
      "day": 5,
-     "end": "13:00",
-     "kind": "",
-     "location": "Room 212",
-     "shared_with": [],
-     "start": "09:00",
-     "text": "M&P: Anat. Kassenova №212"
-    },
-    {
-     "day": 5,
      "end": "19:00",
      "kind": "lecture",
      "location": "ФФИП 316",
@@ -636,7 +627,7 @@
     },
     {
      "day": 0,
-     "end": "16:00",
+     "end": "14:00",
      "kind": "",
      "location": "Room 316",
      "shared_with": [],
@@ -753,7 +744,7 @@
     },
     {
      "day": 1,
-     "end": "13:00",
+     "end": "11:00",
      "kind": "",
      "location": "Room 209",
      "shared_with": [],
@@ -861,7 +852,7 @@
     },
     {
      "day": 2,
-     "end": "15:00",
+     "end": "13:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
@@ -969,7 +960,7 @@
     },
     {
      "day": 2,
-     "end": "16:00",
+     "end": "14:00",
      "kind": "",
      "location": "Room 221",
      "shared_with": [],
@@ -1068,7 +1059,7 @@
     },
     {
      "day": 1,
-     "end": "15:00",
+     "end": "13:00",
      "kind": "",
      "location": "Room 311",
      "shared_with": [],
@@ -1149,7 +1140,7 @@
     },
     {
      "day": 0,
-     "end": "15:00",
+     "end": "13:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
@@ -1302,7 +1293,7 @@
     },
     {
      "day": 4,
-     "end": "15:00",
+     "end": "13:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
@@ -1392,7 +1383,7 @@
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "16:00",
+     "start": "18:00",
      "text": "M&P: Anat. Karchalova №211"
     },
     {
@@ -1462,15 +1453,6 @@
      "shared_with": [],
      "start": "11:00",
      "text": "D&H: Immun. CC 3 Akimnyazova №311"
-    },
-    {
-     "day": 1,
-     "end": "20:00",
-     "kind": "",
-     "location": "Room 211",
-     "shared_with": [],
-     "start": "18:00",
-     "text": "M&P: Anat. Kadyrova №211"
     },
     {
      "day": 2,
@@ -1569,7 +1551,7 @@
     },
     {
      "day": 1,
-     "end": "15:00",
+     "end": "13:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
@@ -1664,11 +1646,11 @@
     },
     {
      "day": 1,
-     "end": "19:00",
+     "end": "15:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "15:00",
+     "start": "13:00",
      "text": "M&P: Anat. Sharipova №310"
     },
     {
@@ -1759,7 +1741,7 @@
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "08:00",
+     "start": "10:00",
      "text": "M&P: Anat. Eshim №310"
     },
     {
@@ -1824,7 +1806,7 @@
     },
     {
      "day": 1,
-     "end": "16:00",
+     "end": "14:00",
      "kind": "",
      "location": "Room 221",
      "shared_with": [],
@@ -1915,7 +1897,7 @@
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
-     "start": "11:00",
+     "start": "13:00",
      "text": "M&P: Anat. Eshim №321"
     },
     {
@@ -2002,7 +1984,7 @@
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "08:00",
+     "start": "10:00",
      "text": "M&P: Anat. Eshim №310"
     },
     {
@@ -2094,7 +2076,7 @@
    "events": [
     {
      "day": 0,
-     "end": "16:00",
+     "end": "14:00",
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
@@ -3381,10 +3363,10 @@
      "day": 0,
      "end": "11:00",
      "kind": "seminar",
-     "location": "Room 311",
+     "location": "Room 221",
      "shared_with": [],
      "start": "10:00",
-     "text": "Anatomy sem Yermakhanbet №311"
+     "text": "Anatomy sem Yermakhanbet №221"
     },
     {
      "day": 0,
@@ -3434,10 +3416,10 @@
      "day": 0,
      "end": "12:00",
      "kind": "seminar",
-     "location": "Room 311",
+     "location": "Room 212",
      "shared_with": [],
      "start": "11:00",
-     "text": "Anatomy sem Yermakhanbet №311"
+     "text": "Anatomy sem Yermakhanbet №212"
     },
     {
      "day": 0,
@@ -3583,15 +3565,6 @@
     },
     {
      "day": 0,
-     "end": "13:00",
-     "kind": "seminar",
-     "location": "Room 211",
-     "shared_with": [],
-     "start": "12:00",
-     "text": "Anatomy sem Abish №211"
-    },
-    {
-     "day": 0,
      "end": "14:00",
      "kind": "",
      "location": "Room 303",
@@ -3600,6 +3573,15 @@
      ],
      "start": "13:00",
      "text": "CC Anatomy №303"
+    },
+    {
+     "day": 0,
+     "end": "16:00",
+     "kind": "seminar",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "15:00",
+     "text": "Anatomy sem Abish №211"
     },
     {
      "day": 0,
@@ -3656,10 +3638,10 @@
      "day": 0,
      "end": "12:00",
      "kind": "seminar",
-     "location": "Room 211",
+     "location": "Room 220",
      "shared_with": [],
      "start": "11:00",
-     "text": "Anatomy sem Abish №211"
+     "text": "Anatomy sem Abish №220"
     },
     {
      "day": 0,

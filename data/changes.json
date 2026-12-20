@@ -7783,5 +7783,338 @@
   "week": "2026-12-21",
   "at": "2026-12-20T10:40:09+00:00",
   "why": "new week vs 2026-12-14"
+ },
+ {
+  "group": "m-25-01-eng",
+  "name": "M 25-01 eng",
+  "kind": "removed",
+  "text": "Mon 09:00-13:00 M&P: Anat. Kassenova №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-01-eng",
+  "name": "M 25-01 eng",
+  "kind": "added",
+  "text": "Mon 10:00-12:00 M&P: Anat. Kassenova №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-01-kaz",
+  "name": "M 25-01 каз",
+  "kind": "removed",
+  "text": "Fri 08:00-12:00 МиФ анат Мукашева №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-01-kaz",
+  "name": "M 25-01 каз",
+  "kind": "added",
+  "text": "Fri 10:00-12:00 МиФ анат Мукашева №315",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-01-rus",
+  "name": "M 25-01 рус",
+  "kind": "changed",
+  "text": "Fri 13:00-17:00 МиФ анат Ибышева №307  ->  13:00-15:00 МиФ анат Ибышева №307",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-02-eng",
+  "name": "M 25-02 eng",
+  "kind": "removed",
+  "text": "Mon 13:00-17:00 M&P: Anat. Kassenova №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-02-eng",
+  "name": "M 25-02 eng",
+  "kind": "removed",
+  "text": "Sat 09:00-13:00 M&P: Anat. Kassenova №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-02-eng",
+  "name": "M 25-02 eng",
+  "kind": "added",
+  "text": "Mon 14:00-16:00 M&P: Anat. Kassenova №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-02-kaz",
+  "name": "M 25-02 каз",
+  "kind": "changed",
+  "text": "Mon 13:00-17:00 МиФ анат Ибышева №307  ->  13:00-15:00 МиФ анат Ибышева №307",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-03-eng",
+  "name": "M 25-03 eng",
+  "kind": "changed",
+  "text": "Mon 12:00-16:00 M&P: Anat. Oralkhan №316  ->  12:00-14:00 M&P: Anat. Oralkhan №316",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-03-kaz",
+  "name": "M 25-03 каз",
+  "kind": "removed",
+  "text": "Wed 08:00-12:00 МиФ анат Мукашева №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-03-kaz",
+  "name": "M 25-03 каз",
+  "kind": "added",
+  "text": "Wed 10:00-12:00 МиФ анат Мукашева №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-04-eng",
+  "name": "M 25-04 eng",
+  "kind": "changed",
+  "text": "Tue 09:00-13:00 M&P: Anat. Aitbayeva №209  ->  09:00-11:00 M&P: Anat. Aitbayeva №209",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-05-eng",
+  "name": "M 25-05 eng",
+  "kind": "changed",
+  "text": "Wed 11:00-15:00 M&P: Anat. Aitbayeva №205  ->  11:00-13:00 M&P: Anat. Aitbayeva №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-06-eng",
+  "name": "M 25-06 eng",
+  "kind": "changed",
+  "text": "Wed 12:00-16:00 M&P: Anat. Eshim №221  ->  12:00-14:00 M&P: Anat. Eshim №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-07-eng",
+  "name": "M 25-07 eng",
+  "kind": "changed",
+  "text": "Tue 11:00-15:00 M&P: Anat. Kumishodzhaeva №311  ->  11:00-13:00 M&P: Anat. Kumishodzhaeva №311",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-08-eng",
+  "name": "M 25-08 eng",
+  "kind": "changed",
+  "text": "Mon 11:00-15:00 M&P: Anat. Kumishodzhaeva №310  ->  11:00-13:00 M&P: Anat. Kumishodzhaeva №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-09-eng",
+  "name": "M 25-09 eng",
+  "kind": "changed",
+  "text": "Fri 11:00-15:00 M&P: Anat. Kumishodzhaeva №205  ->  11:00-13:00 M&P: Anat. Kumishodzhaeva №205",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-10-eng",
+  "name": "M 25-10 eng",
+  "kind": "removed",
+  "text": "Wed 16:00-20:00 M&P: Anat. Karchalova №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-10-eng",
+  "name": "M 25-10 eng",
+  "kind": "added",
+  "text": "Wed 18:00-20:00 M&P: Anat. Karchalova №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "removed",
+  "text": "Tue 18:00-20:00 M&P: Anat. Kadyrova №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "changed",
+  "text": "Tue 11:00-15:00 M&P: Anat. Sharipova №310  ->  11:00-13:00 M&P: Anat. Sharipova №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-13-eng",
+  "name": "M 25-13 eng",
+  "kind": "removed",
+  "text": "Tue 15:00-19:00 M&P: Anat. Sharipova №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-13-eng",
+  "name": "M 25-13 eng",
+  "kind": "added",
+  "text": "Tue 13:00-15:00 M&P: Anat. Sharipova №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "removed",
+  "text": "Thu 08:00-12:00 M&P: Anat. Eshim №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-14-eng",
+  "name": "M 25-14 eng",
+  "kind": "added",
+  "text": "Thu 10:00-12:00 M&P: Anat. Eshim №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-15-eng",
+  "name": "M 25-15 eng",
+  "kind": "changed",
+  "text": "Tue 12:00-16:00 M&P: Anat. Baidaulet №221  ->  12:00-14:00 M&P: Anat. Baidaulet №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Tue 11:00-15:00 M&P: Anat. Eshim №321",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "added",
+  "text": "Tue 13:00-15:00 M&P: Anat. Eshim №321",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "removed",
+  "text": "Mon 08:00-11:00 M&P: Anat. Eshim №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-17-eng",
+  "name": "M 25-17 eng",
+  "kind": "added",
+  "text": "Mon 10:00-11:00 M&P: Anat. Eshim №310",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "changed",
+  "text": "Mon 12:00-16:00 M&P: Anat. Eshim №321  ->  12:00-14:00 M&P: Anat. Eshim №321",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-02-eng-october",
+  "name": "M 26-02 eng october",
+  "kind": "changed",
+  "text": "Mon 10:00-11:00 Anatomy sem Yermakhanbet №311  ->  10:00-11:00 Anatomy sem Yermakhanbet №221",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-03-eng-october",
+  "name": "M 26-03 eng october",
+  "kind": "changed",
+  "text": "Mon 11:00-12:00 Anatomy sem Yermakhanbet №311  ->  11:00-12:00 Anatomy sem Yermakhanbet №212",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "removed",
+  "text": "Mon 12:00-13:00 Anatomy sem Abish №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-05-eng-october",
+  "name": "M 26-05 eng october",
+  "kind": "added",
+  "text": "Mon 15:00-16:00 Anatomy sem Abish №211",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-26-06-eng-october",
+  "name": "M 26-06 eng october",
+  "kind": "changed",
+  "text": "Mon 11:00-12:00 Anatomy sem Abish №211  ->  11:00-12:00 Anatomy sem Abish №220",
+  "week": "2026-12-21",
+  "at": "2026-12-20T12:55:17+00:00",
+  "why": "updated"
  }
 ]
