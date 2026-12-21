@@ -8233,5 +8233,41 @@
   "week": "2026-12-21",
   "at": "2026-12-21T07:29:44+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-11-eng",
+  "name": "M 25-11 eng",
+  "kind": "changed",
+  "text": "Wed 13:00-15:00 M&P: Histo Qudaibergenova №316  ->  13:00-17:00 M&P: Histo Qudaibergenova №316",
+  "week": "2026-12-21",
+  "at": "2026-12-21T10:58:13+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "removed",
+  "text": "Sat 10:00-12:00 M&P: Histo Qudaibergenova №307",
+  "week": "2026-12-21",
+  "at": "2026-12-21T10:58:13+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-12-eng",
+  "name": "M 25-12 eng",
+  "kind": "added",
+  "text": "Sat 08:00-12:00 M&P: Histo Qudaibergenova №307",
+  "week": "2026-12-21",
+  "at": "2026-12-21T10:58:13+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-13-eng",
+  "name": "M 25-13 eng",
+  "kind": "changed",
+  "text": "Sat 12:00-14:00 M&P: Histo Qudaibergenova №307  ->  12:00-16:00 M&P: Histo Qudaibergenova №307",
+  "week": "2026-12-21",
+  "at": "2026-12-21T10:58:13+00:00",
+  "why": "updated"
  }
 ]
