@@ -573,12 +573,12 @@
     },
     {
      "day": 4,
-     "end": "12:00",
+     "end": "13:00",
      "kind": "",
-     "location": "Room 303",
+     "location": "Room 211",
      "shared_with": [],
-     "start": "10:00",
-     "text": "D&H: Immun. Sarsenova CC 3 №303"
+     "start": "11:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
@@ -1764,12 +1764,12 @@
     },
     {
      "day": 4,
-     "end": "12:00",
+     "end": "11:00",
      "kind": "",
-     "location": "Room 303",
+     "location": "Room 211",
      "shared_with": [],
-     "start": "10:00",
-     "text": "D&H: Immun. Sarsenova CC 3 №303"
+     "start": "09:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
@@ -2052,12 +2052,12 @@
     },
     {
      "day": 4,
-     "end": "12:00",
+     "end": "11:00",
      "kind": "",
-     "location": "Room 303",
+     "location": "Room 211",
      "shared_with": [],
-     "start": "10:00",
-     "text": "D&H: Immun. Sarsenova CC 3 №303"
+     "start": "09:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
