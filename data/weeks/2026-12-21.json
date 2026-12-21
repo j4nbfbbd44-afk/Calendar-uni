@@ -573,12 +573,12 @@
     },
     {
      "day": 4,
-     "end": "11:00",
+     "end": "12:00",
      "kind": "",
-     "location": "Room 220",
+     "location": "Room 303",
      "shared_with": [],
-     "start": "09:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "start": "10:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №303"
     },
     {
      "day": 4,
@@ -1718,6 +1718,24 @@
      "text": "D&H: Biochem Akanova №315"
     },
     {
+     "day": 1,
+     "end": "10:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "09:00",
+     "text": "M&P: Anat. Eshim №310"
+    },
+    {
+     "day": 1,
+     "end": "13:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "10:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
      "day": 2,
      "end": "11:00",
      "kind": "seminar",
@@ -1746,21 +1764,12 @@
     },
     {
      "day": 4,
-     "end": "13:00",
+     "end": "12:00",
      "kind": "",
-     "location": "Room 310",
+     "location": "Room 303",
      "shared_with": [],
-     "start": "09:00",
-     "text": "M&P: Anat. Eshim №310"
-    },
-    {
-     "day": 4,
-     "end": "15:00",
-     "kind": "",
-     "location": "Room 220",
-     "shared_with": [],
-     "start": "13:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "start": "10:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №303"
     },
     {
      "day": 4,
@@ -1901,15 +1910,6 @@
      "text": "M&P: Anat. Eshim №321"
     },
     {
-     "day": 1,
-     "end": "17:00",
-     "kind": "",
-     "location": "Room 220",
-     "shared_with": [],
-     "start": "15:00",
-     "text": "D&H: Immun. Sarsenova №220"
-    },
-    {
      "day": 2,
      "end": "09:00",
      "kind": "seminar",
@@ -1935,6 +1935,15 @@
      "shared_with": [],
      "start": "08:00",
      "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "17:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "15:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
@@ -2043,12 +2052,12 @@
     },
     {
      "day": 4,
-     "end": "13:00",
+     "end": "12:00",
      "kind": "",
-     "location": "Room 220",
+     "location": "Room 303",
      "shared_with": [],
-     "start": "11:00",
-     "text": "D&H: Immun. Sarsenova №220"
+     "start": "10:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №303"
     },
     {
      "day": 4,
@@ -2084,15 +2093,6 @@
      "text": "M&P: Anat. Eshim №321"
     },
     {
-     "day": 1,
-     "end": "19:00",
-     "kind": "",
-     "location": "Room 220",
-     "shared_with": [],
-     "start": "17:00",
-     "text": "D&H: Immun. Sarsenova №220"
-    },
-    {
      "day": 2,
      "end": "12:00",
      "kind": "",
@@ -2109,6 +2109,15 @@
      "shared_with": [],
      "start": "08:00",
      "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 3,
+     "end": "17:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "15:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
