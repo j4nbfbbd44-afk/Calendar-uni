@@ -465,12 +465,12 @@
     },
     {
      "day": 2,
-     "end": "10:00",
+     "end": "15:00",
      "kind": "",
-     "location": "Room 314",
+     "location": "Room 211",
      "shared_with": [],
-     "start": "08:00",
-     "text": "D&H: Biochem Kudiyarova №314"
+     "start": "13:00",
+     "text": "D&H: Biochem Kudiyarova №211 CC 3"
     },
     {
      "day": 3,
@@ -561,6 +561,15 @@
      "shared_with": [],
      "start": "09:00",
      "text": "M&P: Histo Yedilova №106"
+    },
+    {
+     "day": 2,
+     "end": "15:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "13:00",
+     "text": "D&H: Biochem Kudiyarova №211 CC 3"
     },
     {
      "day": 3,

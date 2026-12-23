@@ -8476,5 +8476,32 @@
   "week": "2026-12-21",
   "at": "2026-12-22T10:53:43+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-01-eng",
+  "name": "M 25-01 eng",
+  "kind": "removed",
+  "text": "Wed 08:00-10:00 D&H: Biochem Kudiyarova №314",
+  "week": "2026-12-21",
+  "at": "2026-12-23T04:58:08+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-01-eng",
+  "name": "M 25-01 eng",
+  "kind": "added",
+  "text": "Wed 13:00-15:00 D&H: Biochem Kudiyarova №211 CC 3",
+  "week": "2026-12-21",
+  "at": "2026-12-23T04:58:08+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-02-eng",
+  "name": "M 25-02 eng",
+  "kind": "added",
+  "text": "Wed 13:00-15:00 D&H: Biochem Kudiyarova №211 CC 3",
+  "week": "2026-12-21",
+  "at": "2026-12-23T04:58:08+00:00",
+  "why": "updated"
  }
 ]
