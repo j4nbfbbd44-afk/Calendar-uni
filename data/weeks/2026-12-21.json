@@ -1946,15 +1946,6 @@
      "text": "Психология Лек Тажина ФФИП 316"
     },
     {
-     "day": 3,
-     "end": "17:00",
-     "kind": "",
-     "location": "Room 211",
-     "shared_with": [],
-     "start": "15:00",
-     "text": "D&H: Immun. Sarsenova CC 3 №211"
-    },
-    {
      "day": 4,
      "end": "13:00",
      "kind": "",
@@ -1962,6 +1953,15 @@
      "shared_with": [],
      "start": "08:00",
      "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 4,
+     "end": "15:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "13:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
@@ -2120,15 +2120,6 @@
      "text": "D&H: Biochem Aitzhan №209"
     },
     {
-     "day": 3,
-     "end": "17:00",
-     "kind": "",
-     "location": "Room 211",
-     "shared_with": [],
-     "start": "15:00",
-     "text": "D&H: Immun. Sarsenova CC 3 №211"
-    },
-    {
      "day": 4,
      "end": "13:00",
      "kind": "",
@@ -2136,6 +2127,15 @@
      "shared_with": [],
      "start": "09:00",
      "text": "M&P: Histo Sherelkhan №222"
+    },
+    {
+     "day": 4,
+     "end": "15:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "13:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,

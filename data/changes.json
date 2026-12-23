@@ -8521,5 +8521,41 @@
   "week": "2026-12-21",
   "at": "2026-12-23T07:11:33+00:00",
   "why": "updated"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "removed",
+  "text": "Thu 15:00-17:00 D&H: Immun. Sarsenova CC 3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-23T14:59:22+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-16-eng",
+  "name": "M 25-16 eng",
+  "kind": "added",
+  "text": "Fri 13:00-15:00 D&H: Immun. Sarsenova CC 3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-23T14:59:22+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "removed",
+  "text": "Thu 15:00-17:00 D&H: Immun. Sarsenova CC 3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-23T14:59:22+00:00",
+  "why": "updated"
+ },
+ {
+  "group": "m-25-18-eng",
+  "name": "M 25-18 eng",
+  "kind": "added",
+  "text": "Fri 13:00-15:00 D&H: Immun. Sarsenova CC 3 №211",
+  "week": "2026-12-21",
+  "at": "2026-12-23T14:59:22+00:00",
+  "why": "updated"
  }
 ]
