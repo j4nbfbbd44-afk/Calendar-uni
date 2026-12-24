@@ -115,9 +115,7 @@
     }
    ],
    "name": "M 25-01 каз",
-   "notes": [
-    "ИКТ - МООК"
-   ],
+   "notes": [],
    "program": "МЕДИЦИНА 2 курс 3 семестр",
    "slug": "m-25-01-kaz"
   },
@@ -217,9 +215,7 @@
     }
    ],
    "name": "M 25-02 каз",
-   "notes": [
-    "ИКТ - МООК"
-   ],
+   "notes": [],
    "program": "МЕДИЦИНА 2 курс 3 семестр",
    "slug": "m-25-02-kaz"
   },
@@ -319,9 +315,7 @@
     }
    ],
    "name": "M 25-03 каз",
-   "notes": [
-    "ИКТ - МООК"
-   ],
+   "notes": [],
    "program": "МЕДИЦИНА 2 курс 3 семестр",
    "slug": "m-25-03-kaz"
   },
@@ -410,9 +404,7 @@
     }
    ],
    "name": "M 25-01 рус",
-   "notes": [
-    "ИКТ - МООК"
-   ],
+   "notes": [],
    "program": "МЕДИЦИНА 2 курс 3 семестр",
    "slug": "m-25-01-rus"
   },
@@ -429,25 +421,52 @@
     },
     {
      "day": 0,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
      "text": "M&P: Anat. Kassenova №205"
     },
     {
      "day": 0,
-     "end": "16:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kassenova №205"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 314",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №314"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №314"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Kudiyarova №314"
     },
     {
      "day": 1,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
@@ -456,25 +475,88 @@
     },
     {
      "day": 1,
-     "end": "14:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Shayakhmetova СС3 №211"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Kassenova №205"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kassenova №205"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kassenova №205"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Kassenova №205"
     },
     {
      "day": 2,
-     "end": "15:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №211 CC 3"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Kudiyarova №211 CC 3"
     },
     {
      "day": 3,
-     "end": "11:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -483,16 +565,43 @@
     },
     {
      "day": 4,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 309",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "M&P: Histo Yedilova №309"
     },
     {
      "day": 4,
-     "end": "16:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №309"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №309"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №309"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -504,14 +613,29 @@
       "M 25-07 eng",
       "M 25-08 eng"
      ],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-02 eng",
+      "M 25-03 eng",
+      "M 25-04 eng",
+      "M 25-05 eng",
+      "M 25-06 eng",
+      "M 25-07 eng",
+      "M 25-08 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     }
    ],
    "name": "M 25-01 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-01-eng"
   },
@@ -519,79 +643,187 @@
    "events": [
     {
      "day": 0,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "seminar",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем ФФИП 316"
     },
     {
      "day": 0,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 314",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "D&H: Biochem Kudiyarova №314"
     },
     {
      "day": 0,
-     "end": "16:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №314"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Kassenova №205"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Kassenova №205"
     },
     {
      "day": 1,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 314",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №314"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №314"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Kudiyarova №314"
     },
     {
      "day": 2,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 106",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "M&P: Histo Yedilova №106"
     },
     {
      "day": 2,
-     "end": "15:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №106"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №106"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №106"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №211 CC 3"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Kudiyarova №211 CC 3"
     },
     {
      "day": 3,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Kassenova №310"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kassenova №310"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kassenova №310"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Kassenova №310"
     },
     {
      "day": 4,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
-     "end": "16:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -603,23 +835,56 @@
       "M 25-07 eng",
       "M 25-08 eng"
      ],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-01 eng",
+      "M 25-03 eng",
+      "M 25-04 eng",
+      "M 25-05 eng",
+      "M 25-06 eng",
+      "M 25-07 eng",
+      "M 25-08 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "19:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "Психология Лек Тажина ФФИП 316"
     }
    ],
    "name": "M 25-02 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-02-eng"
   },
@@ -636,16 +901,25 @@
     },
     {
      "day": 0,
-     "end": "14:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 316",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Oralkhan №316"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Oralkhan №316"
     },
     {
      "day": 1,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
@@ -654,43 +928,133 @@
     },
     {
      "day": 1,
-     "end": "15:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Shayakhmetova СС3 №211"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
      "kind": "",
      "location": "Room 314",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №314"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №314"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Kudiyarova №314"
     },
     {
      "day": 2,
-     "end": "17:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 106",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №106"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №106"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №106"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 106",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Yedilova №106"
     },
     {
      "day": 3,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 307",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "M&P: Anat. Oralkhan №307"
     },
     {
      "day": 3,
-     "end": "17:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Oralkhan №307"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Oralkhan №307"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Oralkhan №307"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
      "kind": "",
      "location": "Room 311",
      "shared_with": [],
-     "start": "15:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №311"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Kudiyarova №311"
     },
     {
      "day": 4,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -702,23 +1066,56 @@
       "M 25-07 eng",
       "M 25-08 eng"
      ],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-01 eng",
+      "M 25-02 eng",
+      "M 25-04 eng",
+      "M 25-05 eng",
+      "M 25-06 eng",
+      "M 25-07 eng",
+      "M 25-08 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "19:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "Психология Лек Тажина ФФИП 316"
     }
    ],
    "name": "M 25-03 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-03-eng"
   },
@@ -726,38 +1123,74 @@
    "events": [
     {
      "day": 0,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 316",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "M&P: Histo Yedilova №316"
     },
     {
      "day": 0,
-     "end": "13:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №316"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №316"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 222",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
      "text": "M&P: Histo Yedilova №222"
     },
     {
      "day": 0,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "D&H: Immun. Sarybayeva СС3 №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Immun. Sarybayeva СС3 №211"
     },
     {
      "day": 1,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 209",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Aitbayeva №209"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Aitbayeva №209"
     },
     {
@@ -771,25 +1204,70 @@
     },
     {
      "day": 2,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 314",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №314"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №314"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Kudiyarova №314"
     },
     {
      "day": 3,
-     "end": "15:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 221",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Aitbayeva №221"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 221",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Aitbayeva №221"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 221",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Aitbayeva №221"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 221",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Aitbayeva №221"
     },
     {
      "day": 4,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 311",
      "shared_with": [],
@@ -798,7 +1276,16 @@
     },
     {
      "day": 4,
-     "end": "16:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kudiyarova №311"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -810,23 +1297,56 @@
       "M 25-07 eng",
       "M 25-08 eng"
      ],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-01 eng",
+      "M 25-02 eng",
+      "M 25-03 eng",
+      "M 25-05 eng",
+      "M 25-06 eng",
+      "M 25-07 eng",
+      "M 25-08 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "19:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "Психология Лек Тажина ФФИП 316"
     }
    ],
    "name": "M 25-04 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-04-eng"
   },
@@ -834,43 +1354,79 @@
    "events": [
     {
      "day": 0,
-     "end": "14:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "D&H: Biochem Yeszhanova №211"
     },
     {
      "day": 0,
-     "end": "20:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "18:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Sarybayeva СС3 №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Immun. Sarybayeva СС3 №211"
     },
     {
      "day": 2,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "seminar",
      "location": "Room 311",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем №311"
     },
     {
      "day": 2,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Aitbayeva №205"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Aitbayeva №205"
     },
     {
      "day": 3,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 311",
      "shared_with": [],
@@ -879,16 +1435,52 @@
     },
     {
      "day": 3,
-     "end": "14:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №311"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №311"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №311"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №211"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Yeszhanova №211"
     },
     {
      "day": 4,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -900,32 +1492,92 @@
       "M 25-07 eng",
       "M 25-08 eng"
      ],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-01 eng",
+      "M 25-02 eng",
+      "M 25-03 eng",
+      "M 25-04 eng",
+      "M 25-06 eng",
+      "M 25-07 eng",
+      "M 25-08 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "14:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
      "text": "M&P: Anat. Aitbayeva №310"
     },
     {
      "day": 5,
-     "end": "19:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Aitbayeva №310"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Aitbayeva №310"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Aitbayeva №310"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "Психология Лек Тажина ФФИП 316"
     }
    ],
    "name": "M 25-05 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-05-eng"
   },
@@ -933,61 +1585,133 @@
    "events": [
     {
      "day": 0,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "seminar",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем ФФИП 316"
     },
     {
      "day": 0,
-     "end": "17:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 222",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
      "text": "M&P: Histo Yedilova №222"
     },
     {
      "day": 0,
-     "end": "20:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №222"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №222"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №222"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "18:00",
+     "start": "08:00",
+     "text": "D&H: Immun. Sarybayeva СС3 №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Immun. Sarybayeva СС3 №211"
     },
     {
      "day": 1,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №211"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №211"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Yeszhanova №211"
     },
     {
      "day": 2,
-     "end": "14:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 315",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №315"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 315",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Eshim №315"
     },
     {
      "day": 3,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №211"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Yeszhanova №211"
     },
     {
      "day": 4,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -999,12 +1723,29 @@
       "M 25-07 eng",
       "M 25-08 eng"
      ],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-01 eng",
+      "M 25-02 eng",
+      "M 25-03 eng",
+      "M 25-04 eng",
+      "M 25-05 eng",
+      "M 25-07 eng",
+      "M 25-08 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -1013,18 +1754,61 @@
     },
     {
      "day": 5,
-     "end": "17:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Eshim №321"
     }
    ],
    "name": "M 25-06 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-06-eng"
   },
@@ -1032,7 +1816,7 @@
    "events": [
     {
      "day": 0,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
@@ -1041,25 +1825,61 @@
     },
     {
      "day": 0,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Immun. Sarybayeva СС3 №211"
     },
     {
      "day": 0,
-     "end": "18:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Sarybayeva СС3 №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 220",
      "shared_with": [],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "M&P: Histo Yespolayeva №220"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 220",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Yespolayeva №220"
     },
     {
      "day": 1,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
@@ -1068,43 +1888,115 @@
     },
     {
      "day": 1,
-     "end": "13:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №205"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
      "kind": "",
      "location": "Room 316",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №316"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Kumishodzhaeva №316"
     },
     {
      "day": 2,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "seminar",
      "location": "Room 311",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем №311"
     },
     {
      "day": 2,
-     "end": "14:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 309",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
      "text": "M&P: Anat. Kumishodzhaeva №309"
     },
     {
      "day": 2,
-     "end": "17:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №309"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №309"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №309"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
      "kind": "",
      "location": "Room 222",
      "shared_with": [],
-     "start": "15:00",
+     "start": "08:00",
+     "text": "M&P: Histo Yespolayeva №222"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Yespolayeva №222"
     },
     {
      "day": 3,
-     "end": "11:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -1113,7 +2005,7 @@
     },
     {
      "day": 4,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -1125,14 +2017,29 @@
       "M 25-06 eng",
       "M 25-08 eng"
      ],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-01 eng",
+      "M 25-02 eng",
+      "M 25-03 eng",
+      "M 25-04 eng",
+      "M 25-05 eng",
+      "M 25-06 eng",
+      "M 25-08 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     }
    ],
    "name": "M 25-07 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-07-eng"
   },
@@ -1140,43 +2047,106 @@
    "events": [
     {
      "day": 0,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "seminar",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем ФФИП 316"
     },
     {
      "day": 0,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "M&P: Anat. Kumishodzhaeva №310"
     },
     {
      "day": 0,
-     "end": "18:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №310"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "D&H: Immun. Sarybayeva СС3 №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Immun. Sarybayeva СС3 №211"
     },
     {
      "day": 1,
-     "end": "17:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 209",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
+     "text": "M&P: Histo Yespolayeva №209"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yespolayeva №209"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yespolayeva №209"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Yespolayeva №209"
     },
     {
      "day": 2,
-     "end": "11:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №209"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Yeszhanova №209"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
      "kind": "",
      "location": "Room 209",
      "shared_with": [],
@@ -1194,25 +2164,52 @@
     },
     {
      "day": 3,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "D&H: Biochem Yeszhanova №211"
     },
     {
      "day": 3,
-     "end": "15:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 222",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №222"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №222"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №222"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Kumishodzhaeva №222"
     },
     {
      "day": 4,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -1224,23 +2221,56 @@
       "M 25-06 eng",
       "M 25-07 eng"
      ],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-01 eng",
+      "M 25-02 eng",
+      "M 25-03 eng",
+      "M 25-04 eng",
+      "M 25-05 eng",
+      "M 25-06 eng",
+      "M 25-07 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "19:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "Психология Лек Тажина ФФИП 316"
     }
    ],
    "name": "M 25-08 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-08-eng"
   },
@@ -1248,43 +2278,79 @@
    "events": [
     {
      "day": 0,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "seminar",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем ФФИП 316"
     },
     {
      "day": 0,
-     "end": "14:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 313",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "D&H: Biochem Kashaganova №313"
     },
     {
      "day": 0,
-     "end": "18:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "D&H: Immun. Sarybayeva СС3 №211"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Immun. Sarybayeva СС3 №211"
     },
     {
      "day": 1,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 313",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Kashaganova №313"
     },
     {
      "day": 3,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -1293,25 +2359,79 @@
     },
     {
      "day": 3,
-     "end": "16:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №205"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №205"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Yedilova №205"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Yedilova №205"
     },
     {
      "day": 4,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 205",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "M&P: Anat. Kumishodzhaeva №205"
     },
     {
      "day": 4,
-     "end": "18:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 205",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №205"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -1319,12 +2439,52 @@
       "M 25-11 eng",
       "M 25-12 eng"
      ],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-10 eng",
+      "M 25-11 eng",
+      "M 25-12 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "12:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №311"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №311"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kumishodzhaeva №311"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
      "kind": "",
      "location": "Room 311",
      "shared_with": [],
@@ -1333,9 +2493,7 @@
     }
    ],
    "name": "M 25-09 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-09-eng"
   },
@@ -1343,7 +2501,7 @@
    "events": [
     {
      "day": 0,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 201",
      "shared_with": [],
@@ -1352,25 +2510,43 @@
     },
     {
      "day": 0,
-     "end": "12:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 201",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. CC 3 Akimnyazova №201"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "seminar",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем ФФИП 316"
     },
     {
      "day": 0,
-     "end": "20:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 220",
      "shared_with": [],
-     "start": "18:00",
+     "start": "08:00",
+     "text": "M&P: Histo Yespolayeva №220"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 220",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Yespolayeva №220"
     },
     {
      "day": 1,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 313",
      "shared_with": [],
@@ -1379,34 +2555,79 @@
     },
     {
      "day": 1,
-     "end": "13:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
      "kind": "",
      "location": "Room 220",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
+     "text": "M&P: Histo Yespolayeva №220"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 220",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Yespolayeva №220"
     },
     {
      "day": 2,
-     "end": "20:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "18:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Karchalova №211"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Karchalova №211"
     },
     {
      "day": 4,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 313",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
      "text": "D&H: Biochem Kashaganova №313"
     },
     {
      "day": 4,
-     "end": "18:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -1414,12 +2635,25 @@
       "M 25-11 eng",
       "M 25-12 eng"
      ],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-09 eng",
+      "M 25-11 eng",
+      "M 25-12 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 309",
      "shared_with": [],
@@ -1428,18 +2662,61 @@
     },
     {
      "day": 5,
-     "end": "19:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Karchalova №309"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Karchalova №309"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Karchalova №309"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "Психология Лек Тажина ФФИП 316"
     }
    ],
    "name": "M 25-10 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-10-eng"
   },
@@ -1447,7 +2724,7 @@
    "events": [
     {
      "day": 0,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 313",
      "shared_with": [],
@@ -1456,43 +2733,106 @@
     },
     {
      "day": 0,
-     "end": "13:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 311",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
+     "text": "D&H: Immun. CC 3 Akimnyazova №311"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Immun. CC 3 Akimnyazova №311"
     },
     {
      "day": 2,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "seminar",
      "location": "Room 311",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем №311"
     },
     {
      "day": 2,
-     "end": "17:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 316",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
+     "text": "M&P: Histo Qudaibergenova №316"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Qudaibergenova №316"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Qudaibergenova №316"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Qudaibergenova №316"
     },
     {
      "day": 3,
-     "end": "20:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "18:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Kadyrova №211"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Kadyrova №211"
     },
     {
      "day": 4,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 313",
      "shared_with": [],
@@ -1501,7 +2841,16 @@
     },
     {
      "day": 4,
-     "end": "18:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -1509,12 +2858,25 @@
       "M 25-10 eng",
       "M 25-12 eng"
      ],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-09 eng",
+      "M 25-10 eng",
+      "M 25-12 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -1523,18 +2885,61 @@
     },
     {
      "day": 5,
-     "end": "16:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
      "kind": "",
      "location": "Room 309",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Kadyrova №309"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kadyrova №309"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Kadyrova №309"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Kadyrova №309"
     }
    ],
    "name": "M 25-11 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-11-eng"
   },
@@ -1542,7 +2947,7 @@
    "events": [
     {
      "day": 0,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 220",
      "shared_with": [],
@@ -1551,34 +2956,79 @@
     },
     {
      "day": 0,
-     "end": "13:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 220",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Tastanbekov №220"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 220",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Tastanbekov №220"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 311",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
+     "text": "D&H: Immun. CC 3 Akimnyazova №311"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Immun. CC 3 Akimnyazova №311"
     },
     {
      "day": 1,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Sharipova №310"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Sharipova №310"
     },
     {
      "day": 2,
-     "end": "14:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 209",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Tastanbekov №209"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Tastanbekov №209"
     },
     {
      "day": 3,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -1587,16 +3037,34 @@
     },
     {
      "day": 3,
-     "end": "12:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
      "kind": "seminar",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем ФФИП 316"
     },
     {
      "day": 4,
-     "end": "18:00",
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -1604,12 +3072,25 @@
       "M 25-10 eng",
       "M 25-11 eng"
      ],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-09 eng",
+      "M 25-10 eng",
+      "M 25-11 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 307",
      "shared_with": [],
@@ -1618,18 +3099,70 @@
     },
     {
      "day": 5,
-     "end": "16:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Qudaibergenova №307"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Qudaibergenova №307"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Qudaibergenova №307"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
      "kind": "",
      "location": "Room 311",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Sharipova №311"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Sharipova №311"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Sharipova №311"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Sharipova №311"
     }
    ],
    "name": "M 25-12 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-12-eng"
   },
@@ -1637,7 +3170,7 @@
    "events": [
     {
      "day": 0,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 201",
      "shared_with": [],
@@ -1646,52 +3179,124 @@
     },
     {
      "day": 0,
-     "end": "15:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 201",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. CC 3 Akimnyazova №201"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 315",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "D&H: Biochem Akanova №315"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 315",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Akanova №315"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 315",
+     "shared_with": [],
+     "start": "08:00",
      "text": "D&H: Biochem Akanova №315"
     },
     {
      "day": 1,
-     "end": "15:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Sharipova №310"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Sharipova №310"
     },
     {
      "day": 2,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "seminar",
      "location": "Room 311",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем №311"
     },
     {
      "day": 3,
-     "end": "18:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 309",
      "shared_with": [],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Sharipova №309"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Sharipova №309"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Sharipova №309"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Sharipova №309"
     },
     {
      "day": 4,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [],
-     "start": "14:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -1700,18 +3305,61 @@
     },
     {
      "day": 5,
-     "end": "16:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
      "kind": "",
      "location": "Room 307",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "M&P: Histo Qudaibergenova №307"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Qudaibergenova №307"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Qudaibergenova №307"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Qudaibergenova №307"
     }
    ],
    "name": "M 25-13 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-13-eng"
   },
@@ -1719,7 +3367,25 @@
    "events": [
     {
      "day": 0,
-     "end": "11:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 315",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Akanova №315"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 315",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Akanova №315"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
      "kind": "",
      "location": "Room 315",
      "shared_with": [],
@@ -1728,194 +3394,38 @@
     },
     {
      "day": 1,
-     "end": "10:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "M&P: Anat. Eshim №310"
     },
     {
      "day": 1,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
      "text": "M&P: Anat. Eshim №321"
     },
     {
-     "day": 2,
-     "end": "11:00",
-     "kind": "seminar",
-     "location": "Room 311",
-     "shared_with": [],
-     "start": "10:00",
-     "text": "Психология Тажина Сем №311"
-    },
-    {
-     "day": 2,
-     "end": "16:00",
-     "kind": "",
-     "location": "Room 307",
-     "shared_with": [],
-     "start": "12:00",
-     "text": "M&P: Histo Kamalova №307"
-    },
-    {
-     "day": 3,
-     "end": "12:00",
-     "kind": "",
-     "location": "Room 310",
-     "shared_with": [],
-     "start": "10:00",
-     "text": "M&P: Anat. Eshim №310"
-    },
-    {
-     "day": 4,
-     "end": "11:00",
-     "kind": "",
-     "location": "Room 211",
-     "shared_with": [],
-     "start": "09:00",
-     "text": "D&H: Immun. Sarsenova CC 3 №211"
-    },
-    {
-     "day": 4,
-     "end": "18:00",
-     "kind": "pe",
-     "location": "sports complex",
-     "shared_with": [
-      "M 25-15 eng",
-      "M 25-16 eng",
-      "M 25-17 eng",
-      "M 25-18 eng"
-     ],
-     "start": "16:00",
-     "text": "Physical Training sports complex"
-    },
-    {
-     "day": 5,
-     "end": "11:00",
-     "kind": "lecture",
-     "location": "ФФИП 316",
-     "shared_with": [],
-     "start": "08:00",
-     "text": "Психология Лек Тажина ФФИП 316"
-    }
-   ],
-   "name": "M 25-14 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
-   "program": "MEDICINE 2 year 3 semester - 17 weeks",
-   "slug": "m-25-14-eng"
-  },
-  {
-   "events": [
-    {
-     "day": 0,
-     "end": "10:00",
-     "kind": "",
-     "location": "Room 201",
-     "shared_with": [],
-     "start": "08:00",
-     "text": "D&H: Immun. CC 3 Akimnyazova №201"
-    },
-    {
      "day": 1,
-     "end": "14:00",
-     "kind": "",
-     "location": "Room 221",
-     "shared_with": [],
-     "start": "12:00",
-     "text": "M&P: Anat. Baidaulet №221"
-    },
-    {
-     "day": 2,
-     "end": "12:00",
-     "kind": "",
-     "location": "Room 307",
-     "shared_with": [],
-     "start": "08:00",
-     "text": "M&P: Histo Kamalova №307"
-    },
-    {
-     "day": 2,
-     "end": "15:00",
-     "kind": "",
-     "location": "Room 313",
-     "shared_with": [],
-     "start": "12:00",
-     "text": "D&H: Biochem Kashaganova №313"
-    },
-    {
-     "day": 3,
-     "end": "12:00",
-     "kind": "",
-     "location": "Room 314",
-     "shared_with": [],
-     "start": "08:00",
-     "text": "M&P: Anat. Baidaulet №314"
-    },
-    {
-     "day": 4,
-     "end": "14:00",
-     "kind": "",
-     "location": "Room 313",
-     "shared_with": [],
-     "start": "12:00",
-     "text": "D&H: Biochem Kashaganova №313"
-    },
-    {
-     "day": 4,
-     "end": "18:00",
-     "kind": "pe",
-     "location": "sports complex",
-     "shared_with": [
-      "M 25-14 eng",
-      "M 25-16 eng",
-      "M 25-17 eng",
-      "M 25-18 eng"
-     ],
-     "start": "16:00",
-     "text": "Physical Training sports complex"
-    },
-    {
-     "day": 5,
-     "end": "11:00",
-     "kind": "lecture",
-     "location": "ФФИП 316",
-     "shared_with": [],
-     "start": "08:00",
-     "text": "Психология Лек Тажина ФФИП 316"
-    },
-    {
-     "day": 5,
-     "end": "12:00",
-     "kind": "seminar",
-     "location": "ФФИП 316",
-     "shared_with": [],
-     "start": "11:00",
-     "text": "Психология Тажина Сем ФФИП 316"
-    }
-   ],
-   "name": "M 25-15 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
-   "program": "MEDICINE 2 year 3 semester - 17 weeks",
-   "slug": "m-25-15-eng"
-  },
-  {
-   "events": [
-    {
-     "day": 1,
-     "end": "15:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Eshim №321"
     },
     {
@@ -1929,16 +3439,448 @@
     },
     {
      "day": 2,
-     "end": "13:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №307"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №307"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №307"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №307"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №310"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 310",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №310"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-15 eng",
+      "M 25-16 eng",
+      "M 25-17 eng",
+      "M 25-18 eng"
+     ],
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-15 eng",
+      "M 25-16 eng",
+      "M 25-17 eng",
+      "M 25-18 eng"
+     ],
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    }
+   ],
+   "name": "M 25-14 eng",
+   "notes": [],
+   "program": "MEDICINE 2 year 3 semester - 17 weeks",
+   "slug": "m-25-14-eng"
+  },
+  {
+   "events": [
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 201",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. CC 3 Akimnyazova №201"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 201",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. CC 3 Akimnyazova №201"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 221",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Baidaulet №221"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 221",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Baidaulet №221"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №307"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №307"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №307"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 307",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №307"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Baidaulet №314"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Baidaulet №314"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Baidaulet №314"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 314",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Baidaulet №314"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 313",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Kashaganova №313"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-14 eng",
+      "M 25-16 eng",
+      "M 25-17 eng",
+      "M 25-18 eng"
+     ],
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-14 eng",
+      "M 25-16 eng",
+      "M 25-17 eng",
+      "M 25-18 eng"
+     ],
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "seminar",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Тажина Сем ФФИП 316"
+    }
+   ],
+   "name": "M 25-15 eng",
+   "notes": [],
+   "program": "MEDICINE 2 year 3 semester - 17 weeks",
+   "slug": "m-25-15-eng"
+  },
+  {
+   "events": [
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "seminar",
+     "location": "Room 311",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Тажина Сем №311"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
      "kind": "",
      "location": "Room 316",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
+     "text": "M&P: Histo Sherelkhan №316"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Sherelkhan №316"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Sherelkhan №316"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 316",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Sherelkhan №316"
     },
     {
      "day": 3,
-     "end": "11:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -1947,7 +3889,7 @@
     },
     {
      "day": 4,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 209",
      "shared_with": [],
@@ -1956,16 +3898,61 @@
     },
     {
      "day": 4,
-     "end": "15:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
      "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
-     "end": "18:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -1974,12 +3961,53 @@
       "M 25-17 eng",
       "M 25-18 eng"
      ],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-14 eng",
+      "M 25-15 eng",
+      "M 25-17 eng",
+      "M 25-18 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "12:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
@@ -1988,9 +4016,7 @@
     }
    ],
    "name": "M 25-16 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-16-eng"
   },
@@ -1998,34 +4024,97 @@
    "events": [
     {
      "day": 0,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 310",
      "shared_with": [],
-     "start": "10:00",
+     "start": "08:00",
      "text": "M&P: Anat. Eshim №310"
     },
     {
      "day": 0,
-     "end": "12:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "M&P: Anat. Eshim №321"
     },
     {
      "day": 1,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 309",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №309"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №309"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Kamalova №309"
+    },
+    {
+     "day": 1,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 309",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Histo Kamalova №309"
     },
     {
      "day": 2,
-     "end": "13:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 212",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №212"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 212",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №212"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 212",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №212"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 212",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №212"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
      "kind": "",
      "location": "Room 212",
      "shared_with": [],
@@ -2034,7 +4123,7 @@
     },
     {
      "day": 3,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -2043,34 +4132,88 @@
     },
     {
      "day": 3,
-     "end": "12:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
      "kind": "seminar",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем ФФИП 316"
     },
     {
      "day": 3,
-     "end": "16:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Eshim №321"
     },
     {
      "day": 4,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
-     "end": "18:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -2079,14 +4222,26 @@
       "M 25-16 eng",
       "M 25-18 eng"
      ],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-14 eng",
+      "M 25-15 eng",
+      "M 25-16 eng",
+      "M 25-18 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     }
    ],
    "name": "M 25-17 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-17-eng"
   },
@@ -2094,16 +4249,52 @@
    "events": [
     {
      "day": 0,
-     "end": "14:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
-     "start": "12:00",
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 0,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
      "text": "M&P: Anat. Eshim №321"
     },
     {
      "day": 2,
-     "end": "12:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 321",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Anat. Eshim №321"
+    },
+    {
+     "day": 2,
+     "end": "09:00",
      "kind": "",
      "location": "Room 321",
      "shared_with": [],
@@ -2112,7 +4303,43 @@
     },
     {
      "day": 3,
-     "end": "13:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 209",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Biochem Aitzhan №209"
+    },
+    {
+     "day": 3,
+     "end": "09:00",
      "kind": "",
      "location": "Room 209",
      "shared_with": [],
@@ -2121,25 +4348,61 @@
     },
     {
      "day": 4,
-     "end": "13:00",
+     "end": "09:00",
      "kind": "",
      "location": "Room 222",
      "shared_with": [],
-     "start": "09:00",
+     "start": "08:00",
      "text": "M&P: Histo Sherelkhan №222"
     },
     {
      "day": 4,
-     "end": "15:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Sherelkhan №222"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Sherelkhan №222"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 222",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "M&P: Histo Sherelkhan №222"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "",
      "location": "Room 211",
      "shared_with": [],
-     "start": "13:00",
+     "start": "08:00",
      "text": "D&H: Immun. Sarsenova CC 3 №211"
     },
     {
      "day": 4,
-     "end": "18:00",
+     "end": "09:00",
+     "kind": "",
+     "location": "Room 211",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "D&H: Immun. Sarsenova CC 3 №211"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
      "kind": "pe",
      "location": "sports complex",
      "shared_with": [
@@ -2148,12 +4411,26 @@
       "M 25-16 eng",
       "M 25-17 eng"
      ],
-     "start": "16:00",
+     "start": "08:00",
+     "text": "Physical Training sports complex"
+    },
+    {
+     "day": 4,
+     "end": "09:00",
+     "kind": "pe",
+     "location": "sports complex",
+     "shared_with": [
+      "M 25-14 eng",
+      "M 25-15 eng",
+      "M 25-16 eng",
+      "M 25-17 eng"
+     ],
+     "start": "08:00",
      "text": "Physical Training sports complex"
     },
     {
      "day": 5,
-     "end": "11:00",
+     "end": "09:00",
      "kind": "lecture",
      "location": "ФФИП 316",
      "shared_with": [],
@@ -2162,18 +4439,34 @@
     },
     {
      "day": 5,
-     "end": "12:00",
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
+     "kind": "lecture",
+     "location": "ФФИП 316",
+     "shared_with": [],
+     "start": "08:00",
+     "text": "Психология Лек Тажина ФФИП 316"
+    },
+    {
+     "day": 5,
+     "end": "09:00",
      "kind": "seminar",
      "location": "ФФИП 316",
      "shared_with": [],
-     "start": "11:00",
+     "start": "08:00",
      "text": "Психология Тажина Сем ФФИП 316"
     }
    ],
    "name": "M 25-18 eng",
-   "notes": [
-    "ICT / Sociology MOOK"
-   ],
+   "notes": [],
    "program": "MEDICINE 2 year 3 semester - 17 weeks",
    "slug": "m-25-18-eng"
   },
